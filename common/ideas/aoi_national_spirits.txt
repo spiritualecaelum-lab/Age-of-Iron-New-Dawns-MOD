@@ -1,0 +1,57 @@
+ideas = {
+    country = {
+        NGC_luxembourg_settlement = {
+            picture = AOI_SPIRIT_NGC_luxembourg_settlement
+            modifier = { stability_factor = -0.02 political_power_factor = -0.05 }
+        }
+        NGC_prussian_military_tradition = {
+            picture = AOI_SPIRIT_NGC_prussian_military_tradition
+            modifier = { army_org_factor = 0.05 army_morale_factor = 0.05 }
+        }
+        NGC_divided_german_nation = {
+            picture = AOI_SPIRIT_NGC_divided_german_nation
+            modifier = { stability_factor = -0.03 political_power_factor = -0.03 }
+        }
+        NGC_industrial_giant = {
+            picture = AOI_SPIRIT_NGC_industrial_giant
+            modifier = { industrial_capacity_factory = 0.05 production_speed_buildings_factor = 0.05 }
+        }
+        SGL_southern_sovereignty = {
+            picture = AOI_SPIRIT_SGL_southern_sovereignty
+            modifier = { stability_factor = 0.02 political_power_factor = 0.02 }
+        }
+        NGC_officer_academy = {
+            picture = AOI_SPIRIT_NGC_officer_academy
+            modifier = { army_org_factor = 0.02 army_morale_factor = 0.02 }
+        }
+        NGC_boreal_institutions = {
+            picture = AOI_SPIRIT_NGC_boreal_institutions
+            modifier = { research_speed_factor = 0.04 political_power_factor = -0.03 }
+        }
+        NGC_boreal_industry = {
+            picture = AOI_SPIRIT_NGC_boreal_industry
+            modifier = { industrial_capacity_factory = 0.04 production_speed_buildings_factor = 0.03 }
+        }
+        NGC_overseas_commerce = {
+            picture = AOI_SPIRIT_NGC_overseas_commerce
+            modifier = { trade_opinion_factor = 0.05 production_speed_buildings_factor = 0.02 }
+        }
+
+        AOI_institutional_reform = {
+            picture = AOI_SPIRIT_AOI_institutional_reform
+            modifier = { stability_factor = 0.02 political_power_factor = 0.03 }
+        }
+        AOI_steel_network = {
+            picture = AOI_SPIRIT_AOI_steel_network
+            modifier = { industrial_capacity_factory = 0.03 production_speed_buildings_factor = 0.03 }
+        }
+        AOI_officer_academies = {
+            picture = AOI_SPIRIT_AOI_officer_academies
+            modifier = { army_org_factor = 0.03 army_morale_factor = 0.02 }
+        }
+        AOI_overseas_commerce = {
+            picture = AOI_SPIRIT_AOI_overseas_commerce
+            modifier = { trade_opinion_factor = 0.04 political_power_factor = 0.02 }
+        }
+    }
+}

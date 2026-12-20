@@ -1,0 +1,2629 @@
+# Age of Iron: Europe and Asia national focus trees, 1880 start.
+
+focus_tree = {
+    id = AOI_TREE_XBR
+    default = no
+    country = {
+        factor = 0
+        modifier = { add = 100 tag = XBR }
+    }
+    continuous_focus_position = { x = 7 y = 8 }
+    focus = {
+        id = AOI_XBR_1880_foundation
+        icon = GFX_AOI_FOCUS_AOI_XBR_1880_foundation
+        x = 7
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = AOI_XBR_state_council
+        icon = GFX_AOI_FOCUS_AOI_XBR_state_council
+        x = 2
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XBR_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XBR_steel_and_rail
+        icon = GFX_AOI_FOCUS_AOI_XBR_steel_and_rail
+        x = 7
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XBR_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XBR_armed_forces
+        icon = GFX_AOI_FOCUS_AOI_XBR_armed_forces
+        x = 12
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XBR_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XBR_constitutional_settlement
+        icon = GFX_AOI_FOCUS_AOI_XBR_constitutional_settlement
+        x = 2
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XBR_state_council }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XBR_industrial_network
+        icon = GFX_AOI_FOCUS_AOI_XBR_industrial_network
+        x = 7
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XBR_steel_and_rail }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XBR_officer_reform
+        icon = GFX_AOI_FOCUS_AOI_XBR_officer_reform
+        x = 12
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XBR_armed_forces }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XBR_diplomatic_balance
+        icon = GFX_AOI_FOCUS_AOI_XBR_diplomatic_balance
+        x = 2
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XBR_constitutional_settlement }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XBR_commercial_routes
+        icon = GFX_AOI_FOCUS_AOI_XBR_commercial_routes
+        x = 7
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XBR_industrial_network }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XBR_modern_reserves
+        icon = GFX_AOI_FOCUS_AOI_XBR_modern_reserves
+        x = 12
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XBR_officer_reform }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XBR_national_programme
+        icon = GFX_AOI_FOCUS_AOI_XBR_national_programme
+        x = 7
+        y = 4
+        cost = 10
+        prerequisite = {
+            focus = AOI_XBR_diplomatic_balance
+            focus = AOI_XBR_commercial_routes
+            focus = AOI_XBR_modern_reserves
+        }
+        completion_reward = {
+            add_ideas = AOI_overseas_commerce
+            add_political_power = 40
+            add_war_support = 0.02
+        }
+    }
+}
+
+focus_tree = {
+    id = AOI_TREE_XFR
+    default = no
+    country = {
+        factor = 0
+        modifier = { add = 100 tag = XFR }
+    }
+    continuous_focus_position = { x = 7 y = 8 }
+    focus = {
+        id = AOI_XFR_1880_foundation
+        icon = GFX_AOI_FOCUS_AOI_XFR_1880_foundation
+        x = 7
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = AOI_XFR_state_council
+        icon = GFX_AOI_FOCUS_AOI_XFR_state_council
+        x = 2
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XFR_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XFR_steel_and_rail
+        icon = GFX_AOI_FOCUS_AOI_XFR_steel_and_rail
+        x = 7
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XFR_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XFR_armed_forces
+        icon = GFX_AOI_FOCUS_AOI_XFR_armed_forces
+        x = 12
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XFR_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XFR_constitutional_settlement
+        icon = GFX_AOI_FOCUS_AOI_XFR_constitutional_settlement
+        x = 2
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XFR_state_council }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XFR_industrial_network
+        icon = GFX_AOI_FOCUS_AOI_XFR_industrial_network
+        x = 7
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XFR_steel_and_rail }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XFR_officer_reform
+        icon = GFX_AOI_FOCUS_AOI_XFR_officer_reform
+        x = 12
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XFR_armed_forces }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XFR_diplomatic_balance
+        icon = GFX_AOI_FOCUS_AOI_XFR_diplomatic_balance
+        x = 2
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XFR_constitutional_settlement }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XFR_commercial_routes
+        icon = GFX_AOI_FOCUS_AOI_XFR_commercial_routes
+        x = 7
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XFR_industrial_network }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XFR_modern_reserves
+        icon = GFX_AOI_FOCUS_AOI_XFR_modern_reserves
+        x = 12
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XFR_officer_reform }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XFR_national_programme
+        icon = GFX_AOI_FOCUS_AOI_XFR_national_programme
+        x = 7
+        y = 4
+        cost = 10
+        prerequisite = {
+            focus = AOI_XFR_diplomatic_balance
+            focus = AOI_XFR_commercial_routes
+            focus = AOI_XFR_modern_reserves
+        }
+        completion_reward = {
+            add_ideas = AOI_overseas_commerce
+            add_political_power = 40
+            add_war_support = 0.02
+        }
+    }
+}
+
+focus_tree = {
+    id = AOI_TREE_XRU
+    default = no
+    country = {
+        factor = 0
+        modifier = { add = 100 tag = XRU }
+    }
+    continuous_focus_position = { x = 7 y = 8 }
+    focus = {
+        id = AOI_XRU_1880_foundation
+        icon = GFX_AOI_FOCUS_AOI_XRU_1880_foundation
+        x = 7
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = AOI_XRU_state_council
+        icon = GFX_AOI_FOCUS_AOI_XRU_state_council
+        x = 2
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XRU_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XRU_steel_and_rail
+        icon = GFX_AOI_FOCUS_AOI_XRU_steel_and_rail
+        x = 7
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XRU_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XRU_armed_forces
+        icon = GFX_AOI_FOCUS_AOI_XRU_armed_forces
+        x = 12
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XRU_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XRU_constitutional_settlement
+        icon = GFX_AOI_FOCUS_AOI_XRU_constitutional_settlement
+        x = 2
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XRU_state_council }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XRU_industrial_network
+        icon = GFX_AOI_FOCUS_AOI_XRU_industrial_network
+        x = 7
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XRU_steel_and_rail }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XRU_officer_reform
+        icon = GFX_AOI_FOCUS_AOI_XRU_officer_reform
+        x = 12
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XRU_armed_forces }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XRU_diplomatic_balance
+        icon = GFX_AOI_FOCUS_AOI_XRU_diplomatic_balance
+        x = 2
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XRU_constitutional_settlement }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XRU_commercial_routes
+        icon = GFX_AOI_FOCUS_AOI_XRU_commercial_routes
+        x = 7
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XRU_industrial_network }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XRU_modern_reserves
+        icon = GFX_AOI_FOCUS_AOI_XRU_modern_reserves
+        x = 12
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XRU_officer_reform }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XRU_national_programme
+        icon = GFX_AOI_FOCUS_AOI_XRU_national_programme
+        x = 7
+        y = 4
+        cost = 10
+        prerequisite = {
+            focus = AOI_XRU_diplomatic_balance
+            focus = AOI_XRU_commercial_routes
+            focus = AOI_XRU_modern_reserves
+        }
+        completion_reward = {
+            add_ideas = AOI_overseas_commerce
+            add_political_power = 40
+            add_war_support = 0.02
+        }
+    }
+}
+
+focus_tree = {
+    id = AOI_TREE_XAH
+    default = no
+    country = {
+        factor = 0
+        modifier = { add = 100 tag = XAH }
+    }
+    continuous_focus_position = { x = 7 y = 8 }
+    focus = {
+        id = AOI_XAH_1880_foundation
+        icon = GFX_AOI_FOCUS_AOI_XAH_1880_foundation
+        x = 7
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = AOI_XAH_state_council
+        icon = GFX_AOI_FOCUS_AOI_XAH_state_council
+        x = 2
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XAH_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XAH_steel_and_rail
+        icon = GFX_AOI_FOCUS_AOI_XAH_steel_and_rail
+        x = 7
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XAH_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XAH_armed_forces
+        icon = GFX_AOI_FOCUS_AOI_XAH_armed_forces
+        x = 12
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XAH_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XAH_constitutional_settlement
+        icon = GFX_AOI_FOCUS_AOI_XAH_constitutional_settlement
+        x = 2
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XAH_state_council }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XAH_industrial_network
+        icon = GFX_AOI_FOCUS_AOI_XAH_industrial_network
+        x = 7
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XAH_steel_and_rail }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XAH_officer_reform
+        icon = GFX_AOI_FOCUS_AOI_XAH_officer_reform
+        x = 12
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XAH_armed_forces }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XAH_diplomatic_balance
+        icon = GFX_AOI_FOCUS_AOI_XAH_diplomatic_balance
+        x = 2
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XAH_constitutional_settlement }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XAH_commercial_routes
+        icon = GFX_AOI_FOCUS_AOI_XAH_commercial_routes
+        x = 7
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XAH_industrial_network }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XAH_modern_reserves
+        icon = GFX_AOI_FOCUS_AOI_XAH_modern_reserves
+        x = 12
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XAH_officer_reform }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XAH_national_programme
+        icon = GFX_AOI_FOCUS_AOI_XAH_national_programme
+        x = 7
+        y = 4
+        cost = 10
+        prerequisite = {
+            focus = AOI_XAH_diplomatic_balance
+            focus = AOI_XAH_commercial_routes
+            focus = AOI_XAH_modern_reserves
+        }
+        completion_reward = {
+            add_ideas = AOI_overseas_commerce
+            add_political_power = 40
+            add_war_support = 0.02
+        }
+    }
+}
+
+focus_tree = {
+    id = AOI_TREE_XOT
+    default = no
+    country = {
+        factor = 0
+        modifier = { add = 100 tag = XOT }
+    }
+    continuous_focus_position = { x = 7 y = 8 }
+    focus = {
+        id = AOI_XOT_1880_foundation
+        icon = GFX_AOI_FOCUS_AOI_XOT_1880_foundation
+        x = 7
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = AOI_XOT_state_council
+        icon = GFX_AOI_FOCUS_AOI_XOT_state_council
+        x = 2
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XOT_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XOT_steel_and_rail
+        icon = GFX_AOI_FOCUS_AOI_XOT_steel_and_rail
+        x = 7
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XOT_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XOT_armed_forces
+        icon = GFX_AOI_FOCUS_AOI_XOT_armed_forces
+        x = 12
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XOT_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XOT_constitutional_settlement
+        icon = GFX_AOI_FOCUS_AOI_XOT_constitutional_settlement
+        x = 2
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XOT_state_council }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XOT_industrial_network
+        icon = GFX_AOI_FOCUS_AOI_XOT_industrial_network
+        x = 7
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XOT_steel_and_rail }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XOT_officer_reform
+        icon = GFX_AOI_FOCUS_AOI_XOT_officer_reform
+        x = 12
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XOT_armed_forces }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XOT_diplomatic_balance
+        icon = GFX_AOI_FOCUS_AOI_XOT_diplomatic_balance
+        x = 2
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XOT_constitutional_settlement }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XOT_commercial_routes
+        icon = GFX_AOI_FOCUS_AOI_XOT_commercial_routes
+        x = 7
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XOT_industrial_network }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XOT_modern_reserves
+        icon = GFX_AOI_FOCUS_AOI_XOT_modern_reserves
+        x = 12
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XOT_officer_reform }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XOT_national_programme
+        icon = GFX_AOI_FOCUS_AOI_XOT_national_programme
+        x = 7
+        y = 4
+        cost = 10
+        prerequisite = {
+            focus = AOI_XOT_diplomatic_balance
+            focus = AOI_XOT_commercial_routes
+            focus = AOI_XOT_modern_reserves
+        }
+        completion_reward = {
+            add_ideas = AOI_overseas_commerce
+            add_political_power = 40
+            add_war_support = 0.02
+        }
+    }
+}
+
+focus_tree = {
+    id = AOI_TREE_XQG
+    default = no
+    country = {
+        factor = 0
+        modifier = { add = 100 tag = XQG }
+    }
+    continuous_focus_position = { x = 7 y = 8 }
+    focus = {
+        id = AOI_XQG_1880_foundation
+        icon = GFX_AOI_FOCUS_AOI_XQG_1880_foundation
+        x = 7
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = AOI_XQG_state_council
+        icon = GFX_AOI_FOCUS_AOI_XQG_state_council
+        x = 2
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XQG_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XQG_steel_and_rail
+        icon = GFX_AOI_FOCUS_AOI_XQG_steel_and_rail
+        x = 7
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XQG_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XQG_armed_forces
+        icon = GFX_AOI_FOCUS_AOI_XQG_armed_forces
+        x = 12
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XQG_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XQG_constitutional_settlement
+        icon = GFX_AOI_FOCUS_AOI_XQG_constitutional_settlement
+        x = 2
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XQG_state_council }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XQG_industrial_network
+        icon = GFX_AOI_FOCUS_AOI_XQG_industrial_network
+        x = 7
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XQG_steel_and_rail }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XQG_officer_reform
+        icon = GFX_AOI_FOCUS_AOI_XQG_officer_reform
+        x = 12
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XQG_armed_forces }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XQG_diplomatic_balance
+        icon = GFX_AOI_FOCUS_AOI_XQG_diplomatic_balance
+        x = 2
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XQG_constitutional_settlement }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XQG_commercial_routes
+        icon = GFX_AOI_FOCUS_AOI_XQG_commercial_routes
+        x = 7
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XQG_industrial_network }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XQG_modern_reserves
+        icon = GFX_AOI_FOCUS_AOI_XQG_modern_reserves
+        x = 12
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XQG_officer_reform }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XQG_national_programme
+        icon = GFX_AOI_FOCUS_AOI_XQG_national_programme
+        x = 7
+        y = 4
+        cost = 10
+        prerequisite = {
+            focus = AOI_XQG_diplomatic_balance
+            focus = AOI_XQG_commercial_routes
+            focus = AOI_XQG_modern_reserves
+        }
+        completion_reward = {
+            add_ideas = AOI_overseas_commerce
+            add_political_power = 40
+            add_war_support = 0.02
+        }
+    }
+}
+
+focus_tree = {
+    id = AOI_TREE_XJP
+    default = no
+    country = {
+        factor = 0
+        modifier = { add = 100 tag = XJP }
+    }
+    continuous_focus_position = { x = 7 y = 8 }
+    focus = {
+        id = AOI_XJP_1880_foundation
+        icon = GFX_AOI_FOCUS_AOI_XJP_1880_foundation
+        x = 7
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = AOI_XJP_state_council
+        icon = GFX_AOI_FOCUS_AOI_XJP_state_council
+        x = 2
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XJP_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XJP_steel_and_rail
+        icon = GFX_AOI_FOCUS_AOI_XJP_steel_and_rail
+        x = 7
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XJP_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XJP_armed_forces
+        icon = GFX_AOI_FOCUS_AOI_XJP_armed_forces
+        x = 12
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XJP_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XJP_constitutional_settlement
+        icon = GFX_AOI_FOCUS_AOI_XJP_constitutional_settlement
+        x = 2
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XJP_state_council }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XJP_industrial_network
+        icon = GFX_AOI_FOCUS_AOI_XJP_industrial_network
+        x = 7
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XJP_steel_and_rail }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XJP_officer_reform
+        icon = GFX_AOI_FOCUS_AOI_XJP_officer_reform
+        x = 12
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XJP_armed_forces }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XJP_diplomatic_balance
+        icon = GFX_AOI_FOCUS_AOI_XJP_diplomatic_balance
+        x = 2
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XJP_constitutional_settlement }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XJP_commercial_routes
+        icon = GFX_AOI_FOCUS_AOI_XJP_commercial_routes
+        x = 7
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XJP_industrial_network }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XJP_modern_reserves
+        icon = GFX_AOI_FOCUS_AOI_XJP_modern_reserves
+        x = 12
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XJP_officer_reform }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XJP_national_programme
+        icon = GFX_AOI_FOCUS_AOI_XJP_national_programme
+        x = 7
+        y = 4
+        cost = 10
+        prerequisite = {
+            focus = AOI_XJP_diplomatic_balance
+            focus = AOI_XJP_commercial_routes
+            focus = AOI_XJP_modern_reserves
+        }
+        completion_reward = {
+            add_ideas = AOI_overseas_commerce
+            add_political_power = 40
+            add_war_support = 0.02
+        }
+    }
+}
+
+focus_tree = {
+    id = AOI_TREE_ITA
+    default = no
+    country = {
+        factor = 0
+        modifier = { add = 100 tag = ITA }
+    }
+    continuous_focus_position = { x = 7 y = 8 }
+    focus = {
+        id = AOI_ITA_1880_foundation
+        icon = GFX_AOI_FOCUS_AOI_ITA_1880_foundation
+        x = 7
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = AOI_ITA_state_council
+        icon = GFX_AOI_FOCUS_AOI_ITA_state_council
+        x = 2
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_ITA_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_ITA_steel_and_rail
+        icon = GFX_AOI_FOCUS_AOI_ITA_steel_and_rail
+        x = 7
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_ITA_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_ITA_armed_forces
+        icon = GFX_AOI_FOCUS_AOI_ITA_armed_forces
+        x = 12
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_ITA_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_ITA_constitutional_settlement
+        icon = GFX_AOI_FOCUS_AOI_ITA_constitutional_settlement
+        x = 2
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_ITA_state_council }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_ITA_industrial_network
+        icon = GFX_AOI_FOCUS_AOI_ITA_industrial_network
+        x = 7
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_ITA_steel_and_rail }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_ITA_officer_reform
+        icon = GFX_AOI_FOCUS_AOI_ITA_officer_reform
+        x = 12
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_ITA_armed_forces }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_ITA_diplomatic_balance
+        icon = GFX_AOI_FOCUS_AOI_ITA_diplomatic_balance
+        x = 2
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_ITA_constitutional_settlement }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_ITA_commercial_routes
+        icon = GFX_AOI_FOCUS_AOI_ITA_commercial_routes
+        x = 7
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_ITA_industrial_network }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_ITA_modern_reserves
+        icon = GFX_AOI_FOCUS_AOI_ITA_modern_reserves
+        x = 12
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_ITA_officer_reform }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_ITA_national_programme
+        icon = GFX_AOI_FOCUS_AOI_ITA_national_programme
+        x = 7
+        y = 4
+        cost = 10
+        prerequisite = {
+            focus = AOI_ITA_diplomatic_balance
+            focus = AOI_ITA_commercial_routes
+            focus = AOI_ITA_modern_reserves
+        }
+        completion_reward = {
+            add_ideas = AOI_overseas_commerce
+            add_political_power = 40
+            add_war_support = 0.02
+        }
+    }
+}
+
+focus_tree = {
+    id = AOI_TREE_SPA
+    default = no
+    country = {
+        factor = 0
+        modifier = { add = 100 tag = SPR }
+    }
+    continuous_focus_position = { x = 7 y = 8 }
+    focus = {
+        id = AOI_SPA_1880_foundation
+        icon = GFX_AOI_FOCUS_AOI_SPA_1880_foundation
+        x = 7
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = AOI_SPA_state_council
+        icon = GFX_AOI_FOCUS_AOI_SPA_state_council
+        x = 2
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_SPA_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_SPA_steel_and_rail
+        icon = GFX_AOI_FOCUS_AOI_SPA_steel_and_rail
+        x = 7
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_SPA_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_SPA_armed_forces
+        icon = GFX_AOI_FOCUS_AOI_SPA_armed_forces
+        x = 12
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_SPA_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_SPA_constitutional_settlement
+        icon = GFX_AOI_FOCUS_AOI_SPA_constitutional_settlement
+        x = 2
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_SPA_state_council }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_SPA_industrial_network
+        icon = GFX_AOI_FOCUS_AOI_SPA_industrial_network
+        x = 7
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_SPA_steel_and_rail }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_SPA_officer_reform
+        icon = GFX_AOI_FOCUS_AOI_SPA_officer_reform
+        x = 12
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_SPA_armed_forces }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_SPA_diplomatic_balance
+        icon = GFX_AOI_FOCUS_AOI_SPA_diplomatic_balance
+        x = 2
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_SPA_constitutional_settlement }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_SPA_commercial_routes
+        icon = GFX_AOI_FOCUS_AOI_SPA_commercial_routes
+        x = 7
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_SPA_industrial_network }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_SPA_modern_reserves
+        icon = GFX_AOI_FOCUS_AOI_SPA_modern_reserves
+        x = 12
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_SPA_officer_reform }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_SPA_national_programme
+        icon = GFX_AOI_FOCUS_AOI_SPA_national_programme
+        x = 7
+        y = 4
+        cost = 10
+        prerequisite = {
+            focus = AOI_SPA_diplomatic_balance
+            focus = AOI_SPA_commercial_routes
+            focus = AOI_SPA_modern_reserves
+        }
+        completion_reward = {
+            add_ideas = AOI_overseas_commerce
+            add_political_power = 40
+            add_war_support = 0.02
+        }
+    }
+}
+
+focus_tree = {
+    id = AOI_TREE_SWE
+    default = no
+    country = {
+        factor = 0
+        modifier = { add = 100 tag = SWE }
+    }
+    continuous_focus_position = { x = 7 y = 8 }
+    focus = {
+        id = AOI_SWE_1880_foundation
+        icon = GFX_AOI_FOCUS_AOI_SWE_1880_foundation
+        x = 7
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = AOI_SWE_state_council
+        icon = GFX_AOI_FOCUS_AOI_SWE_state_council
+        x = 2
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_SWE_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_SWE_steel_and_rail
+        icon = GFX_AOI_FOCUS_AOI_SWE_steel_and_rail
+        x = 7
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_SWE_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_SWE_armed_forces
+        icon = GFX_AOI_FOCUS_AOI_SWE_armed_forces
+        x = 12
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_SWE_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_SWE_constitutional_settlement
+        icon = GFX_AOI_FOCUS_AOI_SWE_constitutional_settlement
+        x = 2
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_SWE_state_council }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_SWE_industrial_network
+        icon = GFX_AOI_FOCUS_AOI_SWE_industrial_network
+        x = 7
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_SWE_steel_and_rail }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_SWE_officer_reform
+        icon = GFX_AOI_FOCUS_AOI_SWE_officer_reform
+        x = 12
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_SWE_armed_forces }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_SWE_diplomatic_balance
+        icon = GFX_AOI_FOCUS_AOI_SWE_diplomatic_balance
+        x = 2
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_SWE_constitutional_settlement }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_SWE_commercial_routes
+        icon = GFX_AOI_FOCUS_AOI_SWE_commercial_routes
+        x = 7
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_SWE_industrial_network }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_SWE_modern_reserves
+        icon = GFX_AOI_FOCUS_AOI_SWE_modern_reserves
+        x = 12
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_SWE_officer_reform }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_SWE_national_programme
+        icon = GFX_AOI_FOCUS_AOI_SWE_national_programme
+        x = 7
+        y = 4
+        cost = 10
+        prerequisite = {
+            focus = AOI_SWE_diplomatic_balance
+            focus = AOI_SWE_commercial_routes
+            focus = AOI_SWE_modern_reserves
+        }
+        completion_reward = {
+            add_ideas = AOI_overseas_commerce
+            add_political_power = 40
+            add_war_support = 0.02
+        }
+    }
+}
+
+focus_tree = {
+    id = AOI_TREE_HOL
+    default = no
+    country = {
+        factor = 0
+        modifier = { add = 100 tag = HOL }
+    }
+    continuous_focus_position = { x = 7 y = 8 }
+    focus = {
+        id = AOI_HOL_1880_foundation
+        icon = GFX_AOI_FOCUS_AOI_HOL_1880_foundation
+        x = 7
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = AOI_HOL_state_council
+        icon = GFX_AOI_FOCUS_AOI_HOL_state_council
+        x = 2
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_HOL_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_HOL_steel_and_rail
+        icon = GFX_AOI_FOCUS_AOI_HOL_steel_and_rail
+        x = 7
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_HOL_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_HOL_armed_forces
+        icon = GFX_AOI_FOCUS_AOI_HOL_armed_forces
+        x = 12
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_HOL_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_HOL_constitutional_settlement
+        icon = GFX_AOI_FOCUS_AOI_HOL_constitutional_settlement
+        x = 2
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_HOL_state_council }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_HOL_industrial_network
+        icon = GFX_AOI_FOCUS_AOI_HOL_industrial_network
+        x = 7
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_HOL_steel_and_rail }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_HOL_officer_reform
+        icon = GFX_AOI_FOCUS_AOI_HOL_officer_reform
+        x = 12
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_HOL_armed_forces }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_HOL_diplomatic_balance
+        icon = GFX_AOI_FOCUS_AOI_HOL_diplomatic_balance
+        x = 2
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_HOL_constitutional_settlement }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_HOL_commercial_routes
+        icon = GFX_AOI_FOCUS_AOI_HOL_commercial_routes
+        x = 7
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_HOL_industrial_network }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_HOL_modern_reserves
+        icon = GFX_AOI_FOCUS_AOI_HOL_modern_reserves
+        x = 12
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_HOL_officer_reform }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_HOL_national_programme
+        icon = GFX_AOI_FOCUS_AOI_HOL_national_programme
+        x = 7
+        y = 4
+        cost = 10
+        prerequisite = {
+            focus = AOI_HOL_diplomatic_balance
+            focus = AOI_HOL_commercial_routes
+            focus = AOI_HOL_modern_reserves
+        }
+        completion_reward = {
+            add_ideas = AOI_overseas_commerce
+            add_political_power = 40
+            add_war_support = 0.02
+        }
+    }
+}
+
+focus_tree = {
+    id = AOI_TREE_BEL
+    default = no
+    country = {
+        factor = 0
+        modifier = { add = 100 tag = BEL }
+    }
+    continuous_focus_position = { x = 7 y = 8 }
+    focus = {
+        id = AOI_BEL_1880_foundation
+        icon = GFX_AOI_FOCUS_AOI_BEL_1880_foundation
+        x = 7
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = AOI_BEL_state_council
+        icon = GFX_AOI_FOCUS_AOI_BEL_state_council
+        x = 2
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_BEL_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_BEL_steel_and_rail
+        icon = GFX_AOI_FOCUS_AOI_BEL_steel_and_rail
+        x = 7
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_BEL_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_BEL_armed_forces
+        icon = GFX_AOI_FOCUS_AOI_BEL_armed_forces
+        x = 12
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_BEL_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_BEL_constitutional_settlement
+        icon = GFX_AOI_FOCUS_AOI_BEL_constitutional_settlement
+        x = 2
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_BEL_state_council }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_BEL_industrial_network
+        icon = GFX_AOI_FOCUS_AOI_BEL_industrial_network
+        x = 7
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_BEL_steel_and_rail }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_BEL_officer_reform
+        icon = GFX_AOI_FOCUS_AOI_BEL_officer_reform
+        x = 12
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_BEL_armed_forces }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_BEL_diplomatic_balance
+        icon = GFX_AOI_FOCUS_AOI_BEL_diplomatic_balance
+        x = 2
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_BEL_constitutional_settlement }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_BEL_commercial_routes
+        icon = GFX_AOI_FOCUS_AOI_BEL_commercial_routes
+        x = 7
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_BEL_industrial_network }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_BEL_modern_reserves
+        icon = GFX_AOI_FOCUS_AOI_BEL_modern_reserves
+        x = 12
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_BEL_officer_reform }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_BEL_national_programme
+        icon = GFX_AOI_FOCUS_AOI_BEL_national_programme
+        x = 7
+        y = 4
+        cost = 10
+        prerequisite = {
+            focus = AOI_BEL_diplomatic_balance
+            focus = AOI_BEL_commercial_routes
+            focus = AOI_BEL_modern_reserves
+        }
+        completion_reward = {
+            add_ideas = AOI_overseas_commerce
+            add_political_power = 40
+            add_war_support = 0.02
+        }
+    }
+}
+
+focus_tree = {
+    id = AOI_TREE_PER
+    default = no
+    country = {
+        factor = 0
+        modifier = { add = 100 tag = PER }
+    }
+    continuous_focus_position = { x = 7 y = 8 }
+    focus = {
+        id = AOI_PER_1880_foundation
+        icon = GFX_AOI_FOCUS_AOI_PER_1880_foundation
+        x = 7
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = AOI_PER_state_council
+        icon = GFX_AOI_FOCUS_AOI_PER_state_council
+        x = 2
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_PER_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_PER_steel_and_rail
+        icon = GFX_AOI_FOCUS_AOI_PER_steel_and_rail
+        x = 7
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_PER_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_PER_armed_forces
+        icon = GFX_AOI_FOCUS_AOI_PER_armed_forces
+        x = 12
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_PER_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_PER_constitutional_settlement
+        icon = GFX_AOI_FOCUS_AOI_PER_constitutional_settlement
+        x = 2
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_PER_state_council }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_PER_industrial_network
+        icon = GFX_AOI_FOCUS_AOI_PER_industrial_network
+        x = 7
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_PER_steel_and_rail }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_PER_officer_reform
+        icon = GFX_AOI_FOCUS_AOI_PER_officer_reform
+        x = 12
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_PER_armed_forces }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_PER_diplomatic_balance
+        icon = GFX_AOI_FOCUS_AOI_PER_diplomatic_balance
+        x = 2
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_PER_constitutional_settlement }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_PER_commercial_routes
+        icon = GFX_AOI_FOCUS_AOI_PER_commercial_routes
+        x = 7
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_PER_industrial_network }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_PER_modern_reserves
+        icon = GFX_AOI_FOCUS_AOI_PER_modern_reserves
+        x = 12
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_PER_officer_reform }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_PER_national_programme
+        icon = GFX_AOI_FOCUS_AOI_PER_national_programme
+        x = 7
+        y = 4
+        cost = 10
+        prerequisite = {
+            focus = AOI_PER_diplomatic_balance
+            focus = AOI_PER_commercial_routes
+            focus = AOI_PER_modern_reserves
+        }
+        completion_reward = {
+            add_ideas = AOI_overseas_commerce
+            add_political_power = 40
+            add_war_support = 0.02
+        }
+    }
+}
+
+focus_tree = {
+    id = AOI_TREE_SIA
+    default = no
+    country = {
+        factor = 0
+        modifier = { add = 100 tag = SIA }
+    }
+    continuous_focus_position = { x = 7 y = 8 }
+    focus = {
+        id = AOI_SIA_1880_foundation
+        icon = GFX_AOI_FOCUS_AOI_SIA_1880_foundation
+        x = 7
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = AOI_SIA_state_council
+        icon = GFX_AOI_FOCUS_AOI_SIA_state_council
+        x = 2
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_SIA_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_SIA_steel_and_rail
+        icon = GFX_AOI_FOCUS_AOI_SIA_steel_and_rail
+        x = 7
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_SIA_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_SIA_armed_forces
+        icon = GFX_AOI_FOCUS_AOI_SIA_armed_forces
+        x = 12
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_SIA_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_SIA_constitutional_settlement
+        icon = GFX_AOI_FOCUS_AOI_SIA_constitutional_settlement
+        x = 2
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_SIA_state_council }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_SIA_industrial_network
+        icon = GFX_AOI_FOCUS_AOI_SIA_industrial_network
+        x = 7
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_SIA_steel_and_rail }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_SIA_officer_reform
+        icon = GFX_AOI_FOCUS_AOI_SIA_officer_reform
+        x = 12
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_SIA_armed_forces }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_SIA_diplomatic_balance
+        icon = GFX_AOI_FOCUS_AOI_SIA_diplomatic_balance
+        x = 2
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_SIA_constitutional_settlement }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_SIA_commercial_routes
+        icon = GFX_AOI_FOCUS_AOI_SIA_commercial_routes
+        x = 7
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_SIA_industrial_network }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_SIA_modern_reserves
+        icon = GFX_AOI_FOCUS_AOI_SIA_modern_reserves
+        x = 12
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_SIA_officer_reform }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_SIA_national_programme
+        icon = GFX_AOI_FOCUS_AOI_SIA_national_programme
+        x = 7
+        y = 4
+        cost = 10
+        prerequisite = {
+            focus = AOI_SIA_diplomatic_balance
+            focus = AOI_SIA_commercial_routes
+            focus = AOI_SIA_modern_reserves
+        }
+        completion_reward = {
+            add_ideas = AOI_overseas_commerce
+            add_political_power = 40
+            add_war_support = 0.02
+        }
+    }
+}
+
+focus_tree = {
+    id = AOI_TREE_XAF
+    default = no
+    country = {
+        factor = 0
+        modifier = { add = 100 tag = XAF }
+    }
+    continuous_focus_position = { x = 7 y = 8 }
+    focus = {
+        id = AOI_XAF_1880_foundation
+        icon = GFX_AOI_FOCUS_AOI_XAF_1880_foundation
+        x = 7
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = AOI_XAF_state_council
+        icon = GFX_AOI_FOCUS_AOI_XAF_state_council
+        x = 2
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XAF_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XAF_steel_and_rail
+        icon = GFX_AOI_FOCUS_AOI_XAF_steel_and_rail
+        x = 7
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XAF_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XAF_armed_forces
+        icon = GFX_AOI_FOCUS_AOI_XAF_armed_forces
+        x = 12
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XAF_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XAF_constitutional_settlement
+        icon = GFX_AOI_FOCUS_AOI_XAF_constitutional_settlement
+        x = 2
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XAF_state_council }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XAF_industrial_network
+        icon = GFX_AOI_FOCUS_AOI_XAF_industrial_network
+        x = 7
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XAF_steel_and_rail }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XAF_officer_reform
+        icon = GFX_AOI_FOCUS_AOI_XAF_officer_reform
+        x = 12
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XAF_armed_forces }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XAF_diplomatic_balance
+        icon = GFX_AOI_FOCUS_AOI_XAF_diplomatic_balance
+        x = 2
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XAF_constitutional_settlement }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XAF_commercial_routes
+        icon = GFX_AOI_FOCUS_AOI_XAF_commercial_routes
+        x = 7
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XAF_industrial_network }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XAF_modern_reserves
+        icon = GFX_AOI_FOCUS_AOI_XAF_modern_reserves
+        x = 12
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XAF_officer_reform }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XAF_national_programme
+        icon = GFX_AOI_FOCUS_AOI_XAF_national_programme
+        x = 7
+        y = 4
+        cost = 10
+        prerequisite = {
+            focus = AOI_XAF_diplomatic_balance
+            focus = AOI_XAF_commercial_routes
+            focus = AOI_XAF_modern_reserves
+        }
+        completion_reward = {
+            add_ideas = AOI_overseas_commerce
+            add_political_power = 40
+            add_war_support = 0.02
+        }
+    }
+}
+
+focus_tree = {
+    id = AOI_TREE_XNP
+    default = no
+    country = {
+        factor = 0
+        modifier = { add = 100 tag = XNP }
+    }
+    continuous_focus_position = { x = 7 y = 8 }
+    focus = {
+        id = AOI_XNP_1880_foundation
+        icon = GFX_AOI_FOCUS_AOI_XNP_1880_foundation
+        x = 7
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = AOI_XNP_state_council
+        icon = GFX_AOI_FOCUS_AOI_XNP_state_council
+        x = 2
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XNP_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XNP_steel_and_rail
+        icon = GFX_AOI_FOCUS_AOI_XNP_steel_and_rail
+        x = 7
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XNP_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XNP_armed_forces
+        icon = GFX_AOI_FOCUS_AOI_XNP_armed_forces
+        x = 12
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XNP_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XNP_constitutional_settlement
+        icon = GFX_AOI_FOCUS_AOI_XNP_constitutional_settlement
+        x = 2
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XNP_state_council }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XNP_industrial_network
+        icon = GFX_AOI_FOCUS_AOI_XNP_industrial_network
+        x = 7
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XNP_steel_and_rail }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XNP_officer_reform
+        icon = GFX_AOI_FOCUS_AOI_XNP_officer_reform
+        x = 12
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XNP_armed_forces }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XNP_diplomatic_balance
+        icon = GFX_AOI_FOCUS_AOI_XNP_diplomatic_balance
+        x = 2
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XNP_constitutional_settlement }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XNP_commercial_routes
+        icon = GFX_AOI_FOCUS_AOI_XNP_commercial_routes
+        x = 7
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XNP_industrial_network }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XNP_modern_reserves
+        icon = GFX_AOI_FOCUS_AOI_XNP_modern_reserves
+        x = 12
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XNP_officer_reform }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XNP_national_programme
+        icon = GFX_AOI_FOCUS_AOI_XNP_national_programme
+        x = 7
+        y = 4
+        cost = 10
+        prerequisite = {
+            focus = AOI_XNP_diplomatic_balance
+            focus = AOI_XNP_commercial_routes
+            focus = AOI_XNP_modern_reserves
+        }
+        completion_reward = {
+            add_ideas = AOI_overseas_commerce
+            add_political_power = 40
+            add_war_support = 0.02
+        }
+    }
+}
+
+focus_tree = {
+    id = AOI_TREE_XTB
+    default = no
+    country = {
+        factor = 0
+        modifier = { add = 100 tag = XTB }
+    }
+    continuous_focus_position = { x = 7 y = 8 }
+    focus = {
+        id = AOI_XTB_1880_foundation
+        icon = GFX_AOI_FOCUS_AOI_XTB_1880_foundation
+        x = 7
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = AOI_XTB_state_council
+        icon = GFX_AOI_FOCUS_AOI_XTB_state_council
+        x = 2
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XTB_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XTB_steel_and_rail
+        icon = GFX_AOI_FOCUS_AOI_XTB_steel_and_rail
+        x = 7
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XTB_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XTB_armed_forces
+        icon = GFX_AOI_FOCUS_AOI_XTB_armed_forces
+        x = 12
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_XTB_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XTB_constitutional_settlement
+        icon = GFX_AOI_FOCUS_AOI_XTB_constitutional_settlement
+        x = 2
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XTB_state_council }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XTB_industrial_network
+        icon = GFX_AOI_FOCUS_AOI_XTB_industrial_network
+        x = 7
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XTB_steel_and_rail }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XTB_officer_reform
+        icon = GFX_AOI_FOCUS_AOI_XTB_officer_reform
+        x = 12
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_XTB_armed_forces }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XTB_diplomatic_balance
+        icon = GFX_AOI_FOCUS_AOI_XTB_diplomatic_balance
+        x = 2
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XTB_constitutional_settlement }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_XTB_commercial_routes
+        icon = GFX_AOI_FOCUS_AOI_XTB_commercial_routes
+        x = 7
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XTB_industrial_network }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_XTB_modern_reserves
+        icon = GFX_AOI_FOCUS_AOI_XTB_modern_reserves
+        x = 12
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_XTB_officer_reform }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_XTB_national_programme
+        icon = GFX_AOI_FOCUS_AOI_XTB_national_programme
+        x = 7
+        y = 4
+        cost = 10
+        prerequisite = {
+            focus = AOI_XTB_diplomatic_balance
+            focus = AOI_XTB_commercial_routes
+            focus = AOI_XTB_modern_reserves
+        }
+        completion_reward = {
+            add_ideas = AOI_overseas_commerce
+            add_political_power = 40
+            add_war_support = 0.02
+        }
+    }
+}
+
+focus_tree = {
+    id = AOI_TREE_SGL
+    default = no
+    country = {
+        factor = 0
+        modifier = { add = 100 tag = SGL }
+    }
+    continuous_focus_position = { x = 7 y = 8 }
+    focus = {
+        id = AOI_SGL_1880_foundation
+        icon = GFX_AOI_FOCUS_AOI_SGL_1880_foundation
+        x = 7
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 35
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = AOI_SGL_state_council
+        icon = GFX_AOI_FOCUS_AOI_SGL_state_council
+        x = 2
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_SGL_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_SGL_steel_and_rail
+        icon = GFX_AOI_FOCUS_AOI_SGL_steel_and_rail
+        x = 7
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_SGL_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_SGL_armed_forces
+        icon = GFX_AOI_FOCUS_AOI_SGL_armed_forces
+        x = 12
+        y = 1
+        cost = 7
+        prerequisite = { focus = AOI_SGL_1880_foundation }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_SGL_constitutional_settlement
+        icon = GFX_AOI_FOCUS_AOI_SGL_constitutional_settlement
+        x = 2
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_SGL_state_council }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_SGL_industrial_network
+        icon = GFX_AOI_FOCUS_AOI_SGL_industrial_network
+        x = 7
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_SGL_steel_and_rail }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_SGL_officer_reform
+        icon = GFX_AOI_FOCUS_AOI_SGL_officer_reform
+        x = 12
+        y = 2
+        cost = 7
+        prerequisite = { focus = AOI_SGL_armed_forces }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_SGL_diplomatic_balance
+        icon = GFX_AOI_FOCUS_AOI_SGL_diplomatic_balance
+        x = 2
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_SGL_constitutional_settlement }
+        completion_reward = {
+            add_ideas = AOI_institutional_reform
+            add_political_power = 20
+        }
+    }
+    focus = {
+        id = AOI_SGL_commercial_routes
+        icon = GFX_AOI_FOCUS_AOI_SGL_commercial_routes
+        x = 7
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_SGL_industrial_network }
+        completion_reward = {
+            add_ideas = AOI_steel_network
+            add_stability = 0.01
+        }
+    }
+    focus = {
+        id = AOI_SGL_modern_reserves
+        icon = GFX_AOI_FOCUS_AOI_SGL_modern_reserves
+        x = 12
+        y = 3
+        cost = 10
+        prerequisite = { focus = AOI_SGL_officer_reform }
+        completion_reward = {
+            add_ideas = AOI_officer_academies
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = AOI_SGL_national_programme
+        icon = GFX_AOI_FOCUS_AOI_SGL_national_programme
+        x = 7
+        y = 4
+        cost = 10
+        prerequisite = {
+            focus = AOI_SGL_diplomatic_balance
+            focus = AOI_SGL_commercial_routes
+            focus = AOI_SGL_modern_reserves
+        }
+        completion_reward = {
+            add_ideas = AOI_overseas_commerce
+            add_political_power = 40
+            add_war_support = 0.02
+        }
+    }
+}

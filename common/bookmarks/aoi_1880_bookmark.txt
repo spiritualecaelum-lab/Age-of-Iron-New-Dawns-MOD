@@ -1,0 +1,211 @@
+bookmarks = {
+    bookmark = {
+        name = AOI_BOOKMARK_1880
+        desc = AOI_BOOKMARK_1880_DESC
+        date = 1880.1.1.12
+        picture = GFX_AOI_BOOKMARK_1880
+        default = yes
+        default_country = NGC
+        NGC = {
+            ideas = { NGC_luxembourg_settlement NGC_prussian_military_tradition NGC_divided_german_nation NGC_industrial_giant }
+            history = AOI_COUNTRY_NGC
+            ideology = imperialism
+            focuses = { NGC_unfinished_nation NGC_crown_and_confederation NGC_bismarcks_majority }
+        }
+        SGL = {
+            ideas = { SGL_southern_sovereignty }
+            history = AOI_COUNTRY_SGL
+            ideology = imperialism
+            minor = yes
+            focuses = { AOI_SGL_1880_foundation AOI_SGL_state_council AOI_SGL_steel_and_rail }
+        }
+        XBR = {
+            ideas = { aoi_xbr_empire_of_shipping }
+            history = AOI_COUNTRY_XBR
+            ideology = imperialism
+            focuses = { AOI_XBR_1880_foundation AOI_XBR_state_council AOI_XBR_steel_and_rail }
+        }
+        XFR = {
+            ideas = { aoi_xfr_republic_under_test }
+            history = AOI_COUNTRY_XFR
+            ideology = republic
+            focuses = { AOI_XFR_1880_foundation AOI_XFR_state_council AOI_XFR_steel_and_rail }
+        }
+        XRU = {
+            ideas = { aoi_xru_emancipation_legacy }
+            history = AOI_COUNTRY_XRU
+            ideology = imperialism
+            focuses = { AOI_XRU_1880_foundation AOI_XRU_state_council AOI_XRU_steel_and_rail }
+        }
+        XAH = {
+            ideas = { aoi_xah_dual_compromise }
+            history = AOI_COUNTRY_XAH
+            ideology = imperialism
+            focuses = { AOI_XAH_1880_foundation AOI_XAH_state_council AOI_XAH_steel_and_rail }
+        }
+        XOT = {
+            ideas = { aoi_xot_debt_and_reform }
+            history = AOI_COUNTRY_XOT
+            ideology = imperialism
+            focuses = { AOI_XOT_1880_foundation AOI_XOT_state_council AOI_XOT_steel_and_rail }
+            minor = yes
+        }
+        XQG = {
+            ideas = { aoi_xqg_self_strengthening }
+            history = AOI_COUNTRY_XQG
+            ideology = heavenly
+            focuses = { AOI_XQG_1880_foundation AOI_XQG_state_council AOI_XQG_steel_and_rail }
+        }
+        XJP = {
+            ideas = { aoi_xjp_meiji_transition }
+            history = AOI_COUNTRY_XJP
+            ideology = imperialism
+            focuses = { AOI_XJP_1880_foundation AOI_XJP_state_council AOI_XJP_steel_and_rail }
+        }
+        ITA = {
+            ideas = { aoi_ita_unification_dividend }
+            history = AOI_COUNTRY_ITA
+            ideology = imperialism
+            focuses = { AOI_ITA_1880_foundation AOI_ITA_state_council AOI_ITA_steel_and_rail }
+            minor = yes
+        }
+        SPR = {
+            ideas = { aoi_spr_restoration_bargain }
+            history = AOI_COUNTRY_SPA
+            ideology = imperialism
+            focuses = { AOI_SPA_1880_foundation AOI_SPA_state_council AOI_SPA_steel_and_rail }
+            minor = yes
+        }
+        SWE = {
+            ideas = { aoi_swe_union_balance }
+            history = AOI_COUNTRY_SWE
+            ideology = constitutional_democracy
+            focuses = { AOI_SWE_1880_foundation AOI_SWE_state_council AOI_SWE_steel_and_rail }
+            minor = yes
+        }
+        HOL = {
+            ideas = { aoi_hol_maritime_ledger }
+            history = AOI_COUNTRY_HOL
+            ideology = constitutional_democracy
+            focuses = { AOI_HOL_1880_foundation AOI_HOL_state_council AOI_HOL_steel_and_rail }
+            minor = yes
+        }
+        BEL = {
+            ideas = { aoi_bel_neutral_industry }
+            history = AOI_COUNTRY_BEL
+            ideology = constitutional_democracy
+            focuses = { AOI_BEL_1880_foundation AOI_BEL_state_council AOI_BEL_steel_and_rail }
+            minor = yes
+        }
+        PER = {
+            ideas = { aoi_per_qajar_concessions }
+            history = AOI_COUNTRY_PER
+            ideology = imperialism
+            focuses = { AOI_PER_1880_foundation AOI_PER_state_council AOI_PER_steel_and_rail }
+            minor = yes
+        }
+        SIA = {
+            ideas = { aoi_sia_buffer_diplomacy }
+            history = AOI_COUNTRY_SIA
+            ideology = imperialism
+            focuses = { AOI_SIA_1880_foundation AOI_SIA_state_council AOI_SIA_steel_and_rail }
+            minor = yes
+        }
+        XAF = {
+            ideas = { aoi_xaf_frontier_jirga }
+            history = AOI_COUNTRY_XAF
+            ideology = tribal_confederation
+            minor = yes
+            focuses = { AOI_XAF_1880_foundation AOI_XAF_state_council AOI_XAF_steel_and_rail }
+        }
+        XNP = {
+            ideas = { aoi_xnp_rana_regency }
+            history = AOI_COUNTRY_XNP
+            ideology = tribal_confederation
+            minor = yes
+            focuses = { AOI_XNP_1880_foundation AOI_XNP_state_council AOI_XNP_steel_and_rail }
+        }
+        XTB = {
+            ideas = { aoi_xtb_plateau_authority }
+            history = AOI_COUNTRY_XTB
+            ideology = theocratic
+            minor = yes
+            focuses = { AOI_XTB_1880_foundation AOI_XTB_state_council AOI_XTB_steel_and_rail }
+        }
+        "---" = { history = AOI_COUNTRY_OTHER }
+        effect = {
+            log = "AOI setup: static history ready"
+            randomize_weather = 188001
+
+            # 1880 owners and cores are loaded from history/states before bookmark effects.
+            NGC = { set_country_flag = NGC_bookmark_1880 }
+            XBR = { add_ideas = aoi_xbr_empire_of_shipping }
+            XFR = { add_ideas = aoi_xfr_republic_under_test }
+            XRU = { add_ideas = aoi_xru_emancipation_legacy }
+            XAH = { add_ideas = aoi_xah_dual_compromise }
+            XOT = { add_ideas = aoi_xot_debt_and_reform }
+            XQG = { add_ideas = aoi_xqg_self_strengthening }
+            XJP = { add_ideas = aoi_xjp_meiji_transition }
+            ITA = { add_ideas = aoi_ita_unification_dividend }
+            SPR = { add_ideas = aoi_spr_restoration_bargain }
+            SWE = { add_ideas = aoi_swe_union_balance }
+            HOL = { add_ideas = aoi_hol_maritime_ledger }
+            BEL = { add_ideas = aoi_bel_neutral_industry }
+            PER = { add_ideas = aoi_per_qajar_concessions }
+            SIA = { add_ideas = aoi_sia_buffer_diplomacy }
+            XAF = { add_ideas = aoi_xaf_frontier_jirga }
+            XNP = { add_ideas = aoi_xnp_rana_regency }
+            XTB = { add_ideas = aoi_xtb_plateau_authority }
+            ITA = {
+                create_country_leader = { name = "Umberto I" ideology = dynastic_imperialism picture = GFX_AOI_Portrait_ITA_umberto_i }
+                set_politics = { ruling_party = imperialism elections_allowed = no }
+                set_popularities = { imperialism = 58 constitutional_democracy = 20 republic = 12 nationalism_despotism = 7 socialism = 3 democratic = 0 fascism = 0 communism = 0 neutrality = 0 }
+            }
+            SPR = {
+                create_country_leader = { name = "Alfonso XII" ideology = dynastic_imperialism picture = GFX_AOI_Portrait_SPA_alfonso_xii }
+                set_politics = { ruling_party = imperialism elections_allowed = no }
+                set_popularities = { imperialism = 55 constitutional_democracy = 25 republic = 10 nationalism_despotism = 7 socialism = 3 }
+            }
+            SWE = {
+                create_country_leader = { name = "Oscar II" ideology = constitutional_monarchism picture = GFX_AOI_Portrait_SWE_oscar_ii }
+                set_politics = { ruling_party = constitutional_democracy elections_allowed = yes }
+                set_popularities = { constitutional_democracy = 55 imperialism = 25 republic = 10 socialism = 7 nationalism_despotism = 3 }
+            }
+            HOL = {
+                create_country_leader = { name = "William III" ideology = constitutional_monarchism picture = GFX_AOI_Portrait_HOL_william_iii }
+                set_politics = { ruling_party = constitutional_democracy elections_allowed = yes }
+                set_popularities = { constitutional_democracy = 58 imperialism = 25 republic = 9 socialism = 5 nationalism_despotism = 3 }
+            }
+            BEL = {
+                create_country_leader = { name = "Leopold II" ideology = constitutional_monarchism picture = GFX_AOI_Portrait_BEL_leopold_ii }
+                set_politics = { ruling_party = constitutional_democracy elections_allowed = yes }
+                set_popularities = { constitutional_democracy = 52 imperialism = 30 republic = 10 socialism = 5 nationalism_despotism = 3 }
+            }
+            PER = {
+                create_country_leader = { name = "Naser al-Din Shah" ideology = dynastic_imperialism picture = GFX_AOI_Portrait_PER_naser_al_din }
+                set_politics = { ruling_party = imperialism elections_allowed = no }
+                set_popularities = { imperialism = 65 theocratic = 20 nationalism_despotism = 10 constitutional_democracy = 5 }
+            }
+            SIA = {
+                create_country_leader = { name = "Chulalongkorn" ideology = dynastic_imperialism picture = GFX_AOI_Portrait_SIA_chulalongkorn }
+                set_politics = { ruling_party = imperialism elections_allowed = no }
+                set_popularities = { imperialism = 60 constitutional_democracy = 15 tribal_confederation = 15 nationalism_despotism = 10 }
+            }
+
+            log = "AOI setup: political setup done"
+            # The campaign opens with a common 1880 industrial and military baseline.
+            set_global_flag = AOI_AFRICA_CRISIS_NOT_RESOLVED
+            every_country = {
+                set_technology = {
+                    AOI_1880_steam_engineering = 1
+                    AOI_1880_telegraph_network = 1
+                    AOI_1880_breech_loading = 1
+                    AOI_1880_steel_artillery = 1
+                    AOI_1880_ironclad_hulls = 1
+                }
+            }
+            log = "AOI setup: technology assigned"
+            NGC = { news_event = { id = age_of_iron.100 hours = 4 } }
+        }
+    }
+}

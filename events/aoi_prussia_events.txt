@@ -1,0 +1,112 @@
+add_namespace = age_of_iron_prussia
+
+
+country_event = {
+    id = age_of_iron_prussia.10
+    title = AOI_SECRET_10_TITLE
+    desc = AOI_SECRET_10_DESC
+    picture = GFX_AOI_SUPEREVENT_BOREAL_REPORT
+    is_triggered_only = yes
+    option = {
+        name = AOI_SECRET_10_A
+        set_country_flag = NGC_clue_1
+        add_political_power = 15
+    }
+}
+
+country_event = {
+    id = age_of_iron_prussia.11
+    title = AOI_SECRET_11_TITLE
+    desc = AOI_SECRET_11_DESC
+    picture = GFX_AOI_SUPEREVENT_BOREAL_REPORT
+    is_triggered_only = yes
+    option = {
+        name = AOI_SECRET_11_A
+        set_country_flag = NGC_clue_2
+        add_political_power = 20
+    }
+}
+
+country_event = {
+    id = age_of_iron_prussia.12
+    title = AOI_SECRET_12_TITLE
+    desc = AOI_SECRET_12_DESC
+    picture = GFX_AOI_SUPEREVENT_BOREAL_REPORT
+    is_triggered_only = yes
+    option = {
+        name = AOI_SECRET_12_A
+        set_country_flag = NGC_clue_3
+        add_political_power = 20
+    }
+}
+
+country_event = {
+    id = age_of_iron_prussia.13
+    title = AOI_SECRET_13_TITLE
+    desc = AOI_SECRET_13_DESC
+    picture = GFX_AOI_SUPEREVENT_BOREAL_REPORT
+    is_triggered_only = yes
+    option = {
+        name = AOI_SECRET_13_A
+        set_country_flag = NGC_order_uncovered
+        add_political_power = 35
+        add_stability = -0.02
+    }
+}
+
+country_event = {
+    id = age_of_iron_prussia.20
+    title = AOI_SUCCESSION_20_TITLE
+    desc = AOI_SUCCESSION_20_DESC
+    picture = GFX_AOI_SUPEREVENT_GERMAN_UNIFICATION_REPORT
+    trigger = {
+        tag = NGC
+        date > 1888.3.8
+        has_country_flag = NGC_watch_succession
+        NOT = { has_country_flag = NGC_succession_resolved }
+    }
+    mean_time_to_happen = { days = 2 }
+    option = {
+        name = AOI_SUCCESSION_20_A
+        set_country_flag = NGC_friedrich_succeeds
+        # Both successors are pre-recruited in country history; promote the selected ruler.
+        promote_character = NGC_friedrich_iii
+        set_country_flag = NGC_succession_resolved
+        set_politics = { ruling_party = constitutional_democracy elections_allowed = yes }
+        add_stability = 0.04
+    }
+    option = {
+        name = AOI_SUCCESSION_20_B
+        set_country_flag = NGC_wilhelm_succeeds
+        promote_character = NGC_wilhelm_ii
+        set_country_flag = NGC_succession_resolved
+        set_politics = { ruling_party = nationalism_despotism elections_allowed = no }
+        add_war_support = 0.04
+    }
+}
+
+
+# Friedrich III's short reign ends in June 1888. The pre-recruited Wilhelm II succeeds him.
+country_event = {
+    id = age_of_iron_prussia.21
+    title = AOI_SUCCESSION_21_TITLE
+    desc = AOI_SUCCESSION_21_DESC
+    picture = GFX_AOI_SUPEREVENT_GERMAN_UNIFICATION_REPORT
+    trigger = {
+        tag = NGC
+        date > 1888.6.14
+        has_country_flag = NGC_friedrich_succeeds
+        NOT = { has_country_flag = NGC_friedrich_death_resolved }
+    }
+    mean_time_to_happen = { days = 1 }
+    option = {
+        name = AOI_SUCCESSION_21_A
+        add_country_leader_role = {
+            character = NGC_wilhelm_ii
+            promote_leader = yes
+            country_leader = { ideology = dynastic_imperialism }
+        }
+        set_politics = { ruling_party = imperialism elections_allowed = no }
+        set_country_flag = NGC_friedrich_death_resolved
+    }
+}

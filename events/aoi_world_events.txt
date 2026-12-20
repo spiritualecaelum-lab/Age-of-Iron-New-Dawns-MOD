@@ -1,0 +1,85 @@
+add_namespace = age_of_iron
+
+news_event = {
+    id = age_of_iron.100
+    title = AOI_NEWS_100_TITLE
+    desc = AOI_NEWS_100_DESC
+    picture = GFX_AOI_SUPEREVENT_AGE_OF_IRON
+    is_triggered_only = yes
+    major = yes
+    immediate = {
+        set_global_flag = AOI_AGE_OF_IRON_BEGUN
+        play_song = "aoi_age_of_iron_theme"
+    }
+    option = { name = AOI_EVENT_ACKNOWLEDGE }
+}
+
+news_event = {
+    id = age_of_iron.101
+    title = AOI_NEWS_101_TITLE
+    desc = AOI_NEWS_101_DESC
+    picture = GFX_AOI_SUPEREVENT_GERMAN_UNIFICATION
+    is_triggered_only = yes
+    major = yes
+    immediate = {
+        set_global_flag = AOI_GERMAN_UNIFICATION_FIRED
+        play_song = "aoi_german_unification"
+    }
+    option = { name = AOI_EVENT_ACKNOWLEDGE }
+}
+
+news_event = {
+    id = age_of_iron.102
+    title = AOI_NEWS_102_TITLE
+    desc = AOI_NEWS_102_DESC
+    picture = GFX_AOI_SUPEREVENT_QING_MANDATE
+    is_triggered_only = yes
+    major = yes
+    immediate = {
+        set_global_flag = AOI_QING_CRISIS_FIRED
+        play_song = "aoi_mandate_of_heaven"
+    }
+    option = { name = AOI_EVENT_ACKNOWLEDGE }
+}
+
+news_event = {
+    id = age_of_iron.103
+    title = AOI_NEWS_103_TITLE
+    desc = AOI_NEWS_103_DESC
+    picture = GFX_AOI_SUPEREVENT_GREAT_GAME
+    is_triggered_only = yes
+    major = yes
+    immediate = {
+        set_global_flag = AOI_GREAT_GAME_FIRED
+        play_song = "aoi_great_game"
+    }
+    option = { name = AOI_EVENT_ACKNOWLEDGE }
+}
+
+news_event = {
+    id = age_of_iron.104
+    title = AOI_NEWS_104_TITLE
+    desc = AOI_NEWS_104_DESC
+    picture = GFX_AOI_SUPEREVENT_BOREAL
+    is_triggered_only = yes
+    major = yes
+    immediate = {
+        set_global_flag = AOI_BOREAL_REVELATION_FIRED
+        play_song = "aoi_boreal_revelation"
+    }
+    option = { name = AOI_EVENT_ACKNOWLEDGE }
+}
+
+news_event = {
+    id = age_of_iron.105
+    title = AOI_NEWS_105_TITLE
+    desc = AOI_NEWS_105_DESC
+    picture = GFX_AOI_SUPEREVENT_BERLIN
+    is_triggered_only = yes
+    major = yes
+    immediate = {
+        set_global_flag = AOI_BERLIN_CONFERENCE_FIRED
+        play_song = "aoi_berlin_conference"
+    }
+    option = { name = AOI_EVENT_ACKNOWLEDGE }
+}

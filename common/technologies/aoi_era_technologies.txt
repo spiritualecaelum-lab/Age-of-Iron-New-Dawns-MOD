@@ -1,0 +1,339 @@
+# Additive AOI research. Keep these IDs stable for existing focus/event/save references.
+technologies = {
+    AOI_1880_steam_engineering = {
+        industrial_capacity_factory = 0.02
+        production_speed_buildings_factor = 0.02
+        path = { leads_to_tech = AOI_1880_precision_gauges research_cost_coeff = 1 }
+        research_cost = 1.00
+        start_year = 1880
+        folder = { name = aoi_age_folder position = { x = 0 y = 0 } }
+        ai_will_do = { factor = 8 }
+        categories = { aoi_period_research industry }
+    }
+
+    AOI_1880_precision_gauges = {
+        production_speed_buildings_factor = 0.015
+        path = { leads_to_tech = AOI_1890_machine_tools research_cost_coeff = 1 }
+        research_cost = 1.00
+        start_year = 1880
+        folder = { name = aoi_age_folder position = { x = 2 y = 0 } }
+        ai_will_do = { factor = 8 }
+        categories = { aoi_period_research industry }
+    }
+
+    AOI_1890_machine_tools = {
+        industrial_capacity_factory = 0.03
+        production_speed_buildings_factor = 0.03
+        path = { leads_to_tech = AOI_1914_total_industry research_cost_coeff = 1 }
+        research_cost = 1.00
+        start_year = 1890
+        folder = { name = aoi_age_folder position = { x = 4 y = 0 } }
+        ai_will_do = { factor = 5 }
+        categories = { aoi_period_research industry }
+        allow = { date > 1889.12.31 }
+    }
+
+    AOI_1914_total_industry = {
+        industrial_capacity_factory = 0.04
+        production_speed_buildings_factor = 0.04
+        path = { leads_to_tech = AOI_1930_chemical_industry research_cost_coeff = 1 }
+        research_cost = 1.36
+        start_year = 1914
+        folder = { name = aoi_age_folder position = { x = 6 y = 0 } }
+        ai_will_do = { factor = 5 }
+        categories = { aoi_period_research industry }
+        allow = { date > 1913.12.31 }
+    }
+
+    AOI_1930_chemical_industry = {
+        industrial_capacity_factory = 0.03
+        research_speed_factor = 0.02
+        path = { leads_to_tech = AOI_1948_quality_control research_cost_coeff = 1 }
+        research_cost = 1.72
+        start_year = 1930
+        folder = { name = aoi_age_folder position = { x = 8 y = 0 } }
+        ai_will_do = { factor = 5 }
+        categories = { aoi_period_research industry }
+        allow = { date > 1929.12.31 }
+    }
+
+    AOI_1948_quality_control = {
+        industrial_capacity_factory = 0.025
+        research_cost = 1.90
+        start_year = 1948
+        folder = { name = aoi_age_folder position = { x = 10 y = 0 } }
+        ai_will_do = { factor = 5 }
+        categories = { aoi_period_research industry }
+        allow = { date > 1947.12.31 }
+    }
+
+    AOI_1880_telegraph_network = {
+        research_speed_factor = 0.02
+        political_power_factor = 0.02
+        path = { leads_to_tech = AOI_1880_subscriber_exchanges research_cost_coeff = 1 }
+        research_cost = 1.00
+        start_year = 1880
+        folder = { name = aoi_age_folder position = { x = 0 y = 0 } }
+        ai_will_do = { factor = 8 }
+        categories = { aoi_period_research electronics }
+    }
+
+    AOI_1880_subscriber_exchanges = {
+        political_power_factor = 0.015
+        path = { leads_to_tech = AOI_1900_radio_telegraphy research_cost_coeff = 1 }
+        research_cost = 1.00
+        start_year = 1880
+        folder = { name = aoi_age_folder position = { x = 2 y = 0 } }
+        ai_will_do = { factor = 8 }
+        categories = { aoi_period_research electronics }
+    }
+
+    AOI_1900_radio_telegraphy = {
+        research_speed_factor = 0.03
+        navy_org_factor = 0.02
+        path = { leads_to_tech = AOI_1910_switchboard_networks research_cost_coeff = 1 }
+        research_cost = 1.18
+        start_year = 1900
+        folder = { name = aoi_age_folder position = { x = 4 y = 0 } }
+        ai_will_do = { factor = 5 }
+        categories = { aoi_period_research electronics }
+        allow = { date > 1899.12.31 }
+    }
+
+    AOI_1910_switchboard_networks = {
+        research_speed_factor = 0.015
+        path = { leads_to_tech = AOI_1940_radar_network research_cost_coeff = 1 }
+        research_cost = 1.36
+        start_year = 1910
+        folder = { name = aoi_age_folder position = { x = 6 y = 0 } }
+        ai_will_do = { factor = 5 }
+        categories = { aoi_period_research electronics }
+        allow = { date > 1909.12.31 }
+    }
+
+    AOI_1940_radar_network = {
+        navy_org_factor = 0.03
+        research_speed_factor = 0.02
+        path = { leads_to_tech = AOI_1946_civil_electronics research_cost_coeff = 1 }
+        research_cost = 1.90
+        start_year = 1940
+        folder = { name = aoi_age_folder position = { x = 8 y = 0 } }
+        ai_will_do = { factor = 5 }
+        categories = { aoi_period_research electronics }
+        allow = { date > 1939.12.31 }
+    }
+
+    AOI_1946_civil_electronics = {
+        research_speed_factor = 0.025
+        research_cost = 1.90
+        start_year = 1946
+        folder = { name = aoi_age_folder position = { x = 10 y = 0 } }
+        ai_will_do = { factor = 5 }
+        categories = { aoi_period_research electronics }
+        allow = { date > 1945.12.31 }
+    }
+
+    AOI_1880_breech_loading = {
+        army_org_factor = 0.02
+        path = { leads_to_tech = AOI_1880_depot_registers research_cost_coeff = 1 }
+        research_cost = 1.00
+        start_year = 1880
+        folder = { name = aoi_age_folder position = { x = 0 y = 0 } }
+        ai_will_do = { factor = 8 }
+        categories = { aoi_period_research train_tech }
+    }
+
+    AOI_1880_depot_registers = {
+        army_morale_factor = 0.01
+        path = { leads_to_tech = AOI_1890_rail_mobilisation research_cost_coeff = 1 }
+        research_cost = 1.00
+        start_year = 1880
+        folder = { name = aoi_age_folder position = { x = 2 y = 0 } }
+        ai_will_do = { factor = 8 }
+        categories = { aoi_period_research train_tech }
+    }
+
+    AOI_1890_rail_mobilisation = {
+        army_org_factor = 0.02
+        army_morale_factor = 0.01
+        path = { leads_to_tech = AOI_1914_staff_system research_cost_coeff = 1 }
+        research_cost = 1.00
+        start_year = 1890
+        folder = { name = aoi_age_folder position = { x = 4 y = 0 } }
+        ai_will_do = { factor = 5 }
+        categories = { aoi_period_research train_tech }
+        allow = { date > 1889.12.31 }
+    }
+
+    AOI_1914_staff_system = {
+        army_org_factor = 0.04
+        army_morale_factor = 0.01
+        path = { leads_to_tech = AOI_1930_motorised_logistics research_cost_coeff = 1 }
+        research_cost = 1.36
+        start_year = 1914
+        folder = { name = aoi_age_folder position = { x = 6 y = 0 } }
+        ai_will_do = { factor = 5 }
+        categories = { aoi_period_research train_tech }
+        allow = { date > 1913.12.31 }
+    }
+
+    AOI_1930_motorised_logistics = {
+        army_org_factor = 0.03
+        army_morale_factor = 0.02
+        path = { leads_to_tech = AOI_1948_relief_logistics research_cost_coeff = 1 }
+        research_cost = 1.72
+        start_year = 1930
+        folder = { name = aoi_age_folder position = { x = 8 y = 0 } }
+        ai_will_do = { factor = 5 }
+        categories = { aoi_period_research train_tech }
+        allow = { date > 1929.12.31 }
+    }
+
+    AOI_1948_relief_logistics = {
+        supply_consumption_factor = -0.02
+        research_cost = 1.90
+        start_year = 1948
+        folder = { name = aoi_age_folder position = { x = 10 y = 0 } }
+        ai_will_do = { factor = 5 }
+        categories = { aoi_period_research train_tech }
+        allow = { date > 1947.12.31 }
+    }
+
+    AOI_1880_steel_artillery = {
+        army_morale_factor = 0.02
+        path = { leads_to_tech = AOI_1886_ordnance_standards research_cost_coeff = 1 }
+        research_cost = 1.00
+        start_year = 1880
+        folder = { name = aoi_age_folder position = { x = 0 y = 0 } }
+        ai_will_do = { factor = 8 }
+        categories = { aoi_period_research artillery }
+    }
+
+    AOI_1886_ordnance_standards = {
+        army_morale_factor = 0.012
+        path = { leads_to_tech = AOI_1900_modern_artillery research_cost_coeff = 1 }
+        research_cost = 1.00
+        start_year = 1886
+        folder = { name = aoi_age_folder position = { x = 2 y = 0 } }
+        ai_will_do = { factor = 8 }
+        categories = { aoi_period_research artillery }
+        allow = { date > 1885.12.31 }
+    }
+
+    AOI_1900_modern_artillery = {
+        army_morale_factor = 0.03
+        path = { leads_to_tech = AOI_1918_service_workshops research_cost_coeff = 1 }
+        research_cost = 1.18
+        start_year = 1900
+        folder = { name = aoi_age_folder position = { x = 4 y = 0 } }
+        ai_will_do = { factor = 5 }
+        categories = { aoi_period_research artillery }
+        allow = { date > 1899.12.31 }
+    }
+
+    AOI_1918_service_workshops = {
+        army_morale_factor = 0.015
+        research_cost = 1.54
+        start_year = 1918
+        folder = { name = aoi_age_folder position = { x = 6 y = 0 } }
+        ai_will_do = { factor = 5 }
+        categories = { aoi_period_research artillery }
+        allow = { date > 1917.12.31 }
+    }
+
+    AOI_1880_ironclad_hulls = {
+        navy_org_factor = 0.02
+        path = { leads_to_tech = AOI_1880_harbour_surveys research_cost_coeff = 1 }
+        research_cost = 1.00
+        start_year = 1880
+        folder = { name = aoi_age_folder position = { x = 0 y = 0 } }
+        ai_will_do = { factor = 8 }
+        categories = { aoi_period_research naval_equipment }
+    }
+
+    AOI_1880_harbour_surveys = {
+        navy_org_factor = 0.012
+        path = { leads_to_tech = AOI_1887_steel_shipyards research_cost_coeff = 1 }
+        research_cost = 1.00
+        start_year = 1880
+        folder = { name = aoi_age_folder position = { x = 2 y = 0 } }
+        ai_will_do = { factor = 8 }
+        categories = { aoi_period_research naval_equipment }
+    }
+
+    AOI_1887_steel_shipyards = {
+        navy_org_factor = 0.015
+        path = { leads_to_tech = AOI_1912_maritime_watch research_cost_coeff = 1 }
+        research_cost = 1.00
+        start_year = 1887
+        folder = { name = aoi_age_folder position = { x = 4 y = 0 } }
+        ai_will_do = { factor = 5 }
+        categories = { aoi_period_research naval_equipment }
+        allow = { date > 1886.12.31 }
+    }
+
+    AOI_1912_maritime_watch = {
+        navy_org_factor = 0.018
+        path = { leads_to_tech = AOI_1948_harbour_rehabilitation research_cost_coeff = 1 }
+        research_cost = 1.36
+        start_year = 1912
+        folder = { name = aoi_age_folder position = { x = 6 y = 0 } }
+        ai_will_do = { factor = 5 }
+        categories = { aoi_period_research naval_equipment }
+        allow = { date > 1911.12.31 }
+    }
+
+    AOI_1948_harbour_rehabilitation = {
+        production_speed_buildings_factor = 0.022
+        research_cost = 1.90
+        start_year = 1948
+        folder = { name = aoi_age_folder position = { x = 8 y = 0 } }
+        ai_will_do = { factor = 5 }
+        categories = { aoi_period_research naval_equipment }
+        allow = { date > 1947.12.31 }
+    }
+
+    AOI_1880_public_laboratories = {
+        research_speed_factor = 0.012
+        path = { leads_to_tech = AOI_1910_experimental_physics research_cost_coeff = 1 }
+        research_cost = 1.00
+        start_year = 1880
+        folder = { name = aoi_age_folder position = { x = 0 y = 0 } }
+        ai_will_do = { factor = 8 }
+        categories = { aoi_period_research electronics }
+    }
+
+    AOI_1910_experimental_physics = {
+        research_speed_factor = 0.018
+        path = { leads_to_tech = AOI_1940_atomic_physics research_cost_coeff = 1 }
+        research_cost = 1.36
+        start_year = 1910
+        folder = { name = aoi_age_folder position = { x = 2 y = 0 } }
+        ai_will_do = { factor = 8 }
+        categories = { aoi_period_research electronics }
+        allow = { date > 1909.12.31 }
+    }
+
+    AOI_1940_atomic_physics = {
+        research_speed_factor = 0.04
+        political_power_factor = 0.01
+        path = { leads_to_tech = AOI_1948_isotope_medicine research_cost_coeff = 1 }
+        research_cost = 1.90
+        start_year = 1940
+        folder = { name = aoi_age_folder position = { x = 4 y = 0 } }
+        ai_will_do = { factor = 5 }
+        categories = { aoi_period_research electronics }
+        allow = { date > 1939.12.31 }
+    }
+
+    AOI_1948_isotope_medicine = {
+        research_speed_factor = 0.017
+        research_cost = 1.90
+        start_year = 1948
+        folder = { name = aoi_age_folder position = { x = 6 y = 0 } }
+        ai_will_do = { factor = 5 }
+        categories = { aoi_period_research electronics }
+        allow = { date > 1947.12.31 }
+    }
+
+}

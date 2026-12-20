@@ -1,0 +1,45 @@
+# Chronology decisions: player-led milestone activation, once globally.
+AOI_era_chronicles = {
+    AOI_1894_east_asian_crisis = {
+        icon = GFX_decision_generic_diplomatic_treaty
+        cost = 25
+        available = { date > 1894.1.1 OR = { tag = XJP tag = XQG } NOT = { has_global_flag = AOI_ERA_1894_RESOLVED } }
+        complete_effect = { news_event = { id = aoi_era.1 } }
+        ai_will_do = { factor = 0 }
+    }
+    AOI_1904_eastern_war = {
+        icon = GFX_decision_generic_diplomatic_treaty
+        cost = 25
+        available = { date > 1904.1.1 OR = { tag = XRU tag = XJP } NOT = { has_global_flag = AOI_ERA_1904_RESOLVED } }
+        complete_effect = { news_event = { id = aoi_era.2 } }
+        ai_will_do = { factor = 0 }
+    }
+    AOI_1914_general_mobilisation = {
+        icon = GFX_decision_generic_diplomatic_treaty
+        cost = 50
+        available = { date > 1914.1.1 OR = { tag = NGC tag = XBR tag = XFR tag = XRU tag = XAH tag = XOT } NOT = { has_global_flag = AOI_ERA_1914_RESOLVED } }
+        complete_effect = { news_event = { id = aoi_era.3 } }
+        ai_will_do = { factor = 0 }
+    }
+    AOI_1929_world_depression = {
+        icon = GFX_decision_generic_construct_civilian
+        cost = 35
+        available = { date > 1929.10.1 NOT = { has_global_flag = AOI_ERA_1929_RESOLVED } }
+        complete_effect = { news_event = { id = aoi_era.4 } }
+        ai_will_do = { factor = 0 }
+    }
+    AOI_1940_scientific_age = {
+        icon = GFX_decision_generic_political_reform
+        cost = 35
+        available = { date > 1940.1.1 NOT = { has_global_flag = AOI_ERA_1940_RESOLVED } }
+        complete_effect = { news_event = { id = aoi_era.5 } }
+        ai_will_do = { factor = 0 }
+    }
+    AOI_1948_long_century = {
+        icon = GFX_decision_generic_political_reform
+        cost = 0
+        available = { date > 1948.1.1 NOT = { has_global_flag = AOI_ERA_1948_RESOLVED } }
+        complete_effect = { news_event = { id = aoi_era.6 } }
+        ai_will_do = { factor = 0 }
+    }
+}

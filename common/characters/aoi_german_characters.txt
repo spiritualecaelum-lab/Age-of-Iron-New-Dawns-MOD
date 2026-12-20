@@ -1,0 +1,34 @@
+characters = {
+    NGC_wilhelm_i = {
+        name = "Wilhelm I"
+        portraits = { civilian = { large = GFX_AOI_Portrait_NGC_wilhelm_i } }
+        country_leader = {
+            ideology = dynastic_imperialism
+            expire = "1888.3.9.1"
+        }
+    }
+    NGC_friedrich_iii = {
+        name = "Friedrich III"
+        portraits = { civilian = { large = GFX_AOI_Portrait_NGC_friedrich_iii } }
+        country_leader = {
+            ideology = constitutional_monarchism
+            expire = "1888.6.15.1"
+        }
+    }
+    SGL_ludwig_ii = {
+        name = "Ludwig II of Bavaria"
+        portraits = { civilian = { large = GFX_AOI_Portrait_SGL_ludwig_ii } }
+        country_leader = {
+            ideology = dynastic_imperialism
+            
+        }
+    }
+    NGC_wilhelm_ii = {
+        name = "Wilhelm II"
+        portraits = { civilian = { large = GFX_AOI_Portrait_NGC_wilhelm_ii } }
+        country_leader = {
+            ideology = military_despotism
+            expire = "1918.11.9.1"
+        }
+    }
+}

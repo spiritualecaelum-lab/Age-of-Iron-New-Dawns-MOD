@@ -1,0 +1,21 @@
+# The Age of Iron — decision categories
+NGC_order_investigation = {
+    icon = GFX_decision_generic_political_reform
+    allowed = { tag = NGC }
+    visible = { tag = NGC }
+    priority = { base = 10 }
+}
+
+AOI_world_crises = {
+    icon = GFX_decision_generic_diplomatic_treaty
+    allowed = { always = yes }
+    visible = { always = yes }
+    priority = { base = 5 }
+}
+
+AOI_era_chronicles = {
+    icon = GFX_decision_generic_diplomatic_treaty
+    allowed = { always = yes }
+    visible = { always = yes }
+    priority = { base = 4 }
+}

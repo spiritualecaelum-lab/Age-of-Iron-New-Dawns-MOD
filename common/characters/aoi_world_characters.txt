@@ -1,0 +1,25 @@
+characters = {
+    XBR_queen_victoria = { name = "Queen Victoria" portraits = { civilian = { large = GFX_AOI_Portrait_XBR_queen_victoria } } country_leader = { ideology = dynastic_imperialism } }
+    XFR_jules_grevy = { name = "Jules Grévy" portraits = { civilian = { large = GFX_AOI_Portrait_XFR_jules_grevy } } country_leader = { ideology = civic_republicanism } }
+    XRU_alexander_ii = { name = "Alexander II" portraits = { civilian = { large = GFX_AOI_Portrait_XRU_alexander_ii } } country_leader = { ideology = dynastic_imperialism } }
+    XAH_franz_joseph = { name = "Franz Joseph I" portraits = { civilian = { large = GFX_AOI_Portrait_XAH_franz_joseph } } country_leader = { ideology = dynastic_imperialism } }
+    XOT_abdulhamid_ii = { name = "Abdulhamid II" portraits = { civilian = { large = GFX_AOI_Portrait_XOT_abdulhamid_ii } } country_leader = { ideology = dynastic_imperialism } }
+    XQG_cixi = { name = "Empress Dowager Cixi" portraits = { civilian = { large = GFX_AOI_Portrait_XQG_cixi } } country_leader = { ideology = confucian_mandate } }
+    XJP_meiji = { name = "Emperor Meiji" portraits = { civilian = { large = GFX_AOI_Portrait_XJP_meiji } } country_leader = { ideology = dynastic_imperialism } }
+    XUS_rutherford_hayes = { name = "Rutherford B. Hayes" portraits = { civilian = { large = GFX_AOI_Portrait_XUS_rutherford_hayes } } country_leader = { ideology = civic_republicanism } }
+    ITA_umberto_i = { name = "Umberto I" portraits = { civilian = { large = GFX_AOI_Portrait_ITA_umberto_i } } country_leader = { ideology = dynastic_imperialism } }
+    XBZ_pedro_ii = { name = "Pedro II" portraits = { civilian = { large = GFX_AOI_Portrait_XBZ_pedro_ii } } country_leader = { ideology = dynastic_imperialism } }
+    SOK_muazu = { name = "Caliph Mu'azu" country_leader = { ideology = islamic_caliphism } }
+    XAF_abdur_rahman = { name = "Abdur Rahman Khan" portraits = { civilian = { large = GFX_AOI_Portrait_XAF_abdur_rahman } } country_leader = { ideology = tribal_monarchy } }
+    XNP_surendra = { name = "Surendra Bikram Shah" portraits = { civilian = { large = GFX_AOI_Portrait_XNP_surendra } } country_leader = { ideology = tribal_monarchy } }
+    XTB_regent = { name = "The Regent of Tibet" portraits = { civilian = { large = GFX_AOI_Portrait_XTB_regent } } country_leader = { ideology = sacred_traditionalism } }
+    XET_yohannes_iv = { name = "Yohannes IV" portraits = { civilian = { large = GFX_AOI_Portrait_XET_yohannes_iv } } country_leader = { ideology = dynastic_imperialism } }
+    ZUL_cetshwayo = { name = "Cetshwayo kaMpande" portraits = { civilian = { large = GFX_AOI_Portrait_ZUL_cetshwayo } } country_leader = { ideology = warrior_confederation } }
+
+    SPA_alfonso_xii = { name = "Alfonso XII" portraits = { civilian = { large = GFX_AOI_Portrait_SPA_alfonso_xii } } country_leader = { ideology = dynastic_imperialism } }
+    SWE_oscar_ii = { name = "Oscar II" portraits = { civilian = { large = GFX_AOI_Portrait_SWE_oscar_ii } } country_leader = { ideology = constitutional_monarchism } }
+    HOL_william_iii = { name = "William III" portraits = { civilian = { large = GFX_AOI_Portrait_HOL_william_iii } } country_leader = { ideology = constitutional_monarchism } }
+    BEL_leopold_ii = { name = "Leopold II" portraits = { civilian = { large = GFX_AOI_Portrait_BEL_leopold_ii } } country_leader = { ideology = constitutional_monarchism } }
+    PER_naser_al_din = { name = "Naser al-Din Shah" portraits = { civilian = { large = GFX_AOI_Portrait_PER_naser_al_din } } country_leader = { ideology = dynastic_imperialism } }
+    SIA_chulalongkorn = { name = "Chulalongkorn" portraits = { civilian = { large = GFX_AOI_Portrait_SIA_chulalongkorn } } country_leader = { ideology = dynastic_imperialism } }
+}

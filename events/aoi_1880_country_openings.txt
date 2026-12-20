@@ -1,0 +1,453 @@
+# Age of Iron: country-specific playable openers. Events dispatch after the first daily tick.
+add_namespace = aoi_1880_opening
+
+country_event = {
+    id = aoi_1880_opening.1
+    title = AOI_1880_OPENING_NGC_TITLE
+    desc = AOI_1880_OPENING_NGC_DESC
+    is_triggered_only = yes
+    trigger = {
+        original_tag = NGC
+        is_ai = no
+    }
+    option = {
+        name = AOI_1880_OPENING_NGC_A
+        set_country_flag = AOI_1880_NGC_CHOICE_A
+        add_stability = 0.02
+        add_political_power = -15
+    }
+    option = {
+        name = AOI_1880_OPENING_NGC_B
+        set_country_flag = AOI_1880_NGC_CHOICE_B
+        army_experience = 10
+        add_war_support = 0.01
+        add_stability = -0.01
+    }
+}
+
+country_event = {
+    id = aoi_1880_opening.2
+    title = AOI_1880_OPENING_SGL_TITLE
+    desc = AOI_1880_OPENING_SGL_DESC
+    is_triggered_only = yes
+    trigger = {
+        original_tag = SGL
+        is_ai = no
+    }
+    option = {
+        name = AOI_1880_OPENING_SGL_A
+        set_country_flag = AOI_1880_SGL_CHOICE_A
+        add_stability = 0.02
+        add_political_power = -10
+    }
+    option = {
+        name = AOI_1880_OPENING_SGL_B
+        set_country_flag = AOI_1880_SGL_CHOICE_B
+        add_political_power = 20
+        add_stability = -0.01
+    }
+}
+
+country_event = {
+    id = aoi_1880_opening.3
+    title = AOI_1880_OPENING_XBR_TITLE
+    desc = AOI_1880_OPENING_XBR_DESC
+    is_triggered_only = yes
+    trigger = {
+        original_tag = XBR
+        is_ai = no
+    }
+    option = {
+        name = AOI_1880_OPENING_XBR_A
+        set_country_flag = AOI_1880_XBR_CHOICE_A
+        add_stability = 0.02
+        add_war_support = -0.015
+    }
+    option = {
+        name = AOI_1880_OPENING_XBR_B
+        set_country_flag = AOI_1880_XBR_CHOICE_B
+        army_experience = 8
+        add_political_power = -15
+    }
+}
+
+country_event = {
+    id = aoi_1880_opening.4
+    title = AOI_1880_OPENING_XFR_TITLE
+    desc = AOI_1880_OPENING_XFR_DESC
+    is_triggered_only = yes
+    trigger = {
+        original_tag = XFR
+        is_ai = no
+    }
+    option = {
+        name = AOI_1880_OPENING_XFR_A
+        set_country_flag = AOI_1880_XFR_CHOICE_A
+        add_stability = 0.03
+        add_political_power = -20
+    }
+    option = {
+        name = AOI_1880_OPENING_XFR_B
+        set_country_flag = AOI_1880_XFR_CHOICE_B
+        army_experience = 9
+        add_war_support = 0.015
+        add_political_power = -10
+    }
+}
+
+country_event = {
+    id = aoi_1880_opening.5
+    title = AOI_1880_OPENING_XRU_TITLE
+    desc = AOI_1880_OPENING_XRU_DESC
+    is_triggered_only = yes
+    trigger = {
+        original_tag = XRU
+        is_ai = no
+    }
+    option = {
+        name = AOI_1880_OPENING_XRU_A
+        set_country_flag = AOI_1880_XRU_CHOICE_A
+        add_stability = 0.025
+        add_political_power = -15
+    }
+    option = {
+        name = AOI_1880_OPENING_XRU_B
+        set_country_flag = AOI_1880_XRU_CHOICE_B
+        add_political_power = 25
+        add_stability = -0.015
+    }
+}
+
+country_event = {
+    id = aoi_1880_opening.6
+    title = AOI_1880_OPENING_XAH_TITLE
+    desc = AOI_1880_OPENING_XAH_DESC
+    is_triggered_only = yes
+    trigger = {
+        original_tag = XAH
+        is_ai = no
+    }
+    option = {
+        name = AOI_1880_OPENING_XAH_A
+        set_country_flag = AOI_1880_XAH_CHOICE_A
+        add_stability = 0.025
+        add_political_power = -15
+    }
+    option = {
+        name = AOI_1880_OPENING_XAH_B
+        set_country_flag = AOI_1880_XAH_CHOICE_B
+        army_experience = 10
+        add_war_support = 0.01
+        add_stability = -0.01
+    }
+}
+
+country_event = {
+    id = aoi_1880_opening.7
+    title = AOI_1880_OPENING_XOT_TITLE
+    desc = AOI_1880_OPENING_XOT_DESC
+    is_triggered_only = yes
+    trigger = {
+        original_tag = XOT
+        is_ai = no
+    }
+    option = {
+        name = AOI_1880_OPENING_XOT_A
+        set_country_flag = AOI_1880_XOT_CHOICE_A
+        add_political_power = 20
+        add_war_support = -0.01
+    }
+    option = {
+        name = AOI_1880_OPENING_XOT_B
+        set_country_flag = AOI_1880_XOT_CHOICE_B
+        army_experience = 8
+        add_stability = 0.01
+        add_political_power = -20
+    }
+}
+
+country_event = {
+    id = aoi_1880_opening.8
+    title = AOI_1880_OPENING_XQG_TITLE
+    desc = AOI_1880_OPENING_XQG_DESC
+    is_triggered_only = yes
+    trigger = {
+        original_tag = XQG
+        is_ai = no
+    }
+    option = {
+        name = AOI_1880_OPENING_XQG_A
+        set_country_flag = AOI_1880_XQG_CHOICE_A
+        add_political_power = 15
+        add_stability = 0.01
+        add_war_support = -0.01
+    }
+    option = {
+        name = AOI_1880_OPENING_XQG_B
+        set_country_flag = AOI_1880_XQG_CHOICE_B
+        army_experience = 8
+        add_war_support = 0.02
+        add_political_power = -15
+    }
+}
+
+country_event = {
+    id = aoi_1880_opening.9
+    title = AOI_1880_OPENING_XJP_TITLE
+    desc = AOI_1880_OPENING_XJP_DESC
+    is_triggered_only = yes
+    trigger = {
+        original_tag = XJP
+        is_ai = no
+    }
+    option = {
+        name = AOI_1880_OPENING_XJP_A
+        set_country_flag = AOI_1880_XJP_CHOICE_A
+        add_stability = 0.025
+        add_political_power = -15
+    }
+    option = {
+        name = AOI_1880_OPENING_XJP_B
+        set_country_flag = AOI_1880_XJP_CHOICE_B
+        army_experience = 10
+        add_war_support = 0.01
+        add_stability = -0.01
+    }
+}
+
+country_event = {
+    id = aoi_1880_opening.10
+    title = AOI_1880_OPENING_ITA_TITLE
+    desc = AOI_1880_OPENING_ITA_DESC
+    is_triggered_only = yes
+    trigger = {
+        original_tag = ITA
+        is_ai = no
+    }
+    option = {
+        name = AOI_1880_OPENING_ITA_A
+        set_country_flag = AOI_1880_ITA_CHOICE_A
+        add_stability = 0.025
+        add_political_power = -15
+    }
+    option = {
+        name = AOI_1880_OPENING_ITA_B
+        set_country_flag = AOI_1880_ITA_CHOICE_B
+        navy_experience = 10
+        add_war_support = 0.01
+        add_political_power = -10
+    }
+}
+
+country_event = {
+    id = aoi_1880_opening.11
+    title = AOI_1880_OPENING_SPA_TITLE
+    desc = AOI_1880_OPENING_SPA_DESC
+    is_triggered_only = yes
+    trigger = {
+        original_tag = SPR
+        is_ai = no
+    }
+    option = {
+        name = AOI_1880_OPENING_SPA_A
+        set_country_flag = AOI_1880_SPA_CHOICE_A
+        add_stability = 0.025
+        add_political_power = -15
+    }
+    option = {
+        name = AOI_1880_OPENING_SPA_B
+        set_country_flag = AOI_1880_SPA_CHOICE_B
+        add_political_power = 25
+        add_stability = -0.015
+    }
+}
+
+country_event = {
+    id = aoi_1880_opening.12
+    title = AOI_1880_OPENING_SWE_TITLE
+    desc = AOI_1880_OPENING_SWE_DESC
+    is_triggered_only = yes
+    trigger = {
+        original_tag = SWE
+        is_ai = no
+    }
+    option = {
+        name = AOI_1880_OPENING_SWE_A
+        set_country_flag = AOI_1880_SWE_CHOICE_A
+        add_stability = 0.025
+        add_political_power = -15
+    }
+    option = {
+        name = AOI_1880_OPENING_SWE_B
+        set_country_flag = AOI_1880_SWE_CHOICE_B
+        add_political_power = 20
+        add_stability = -0.01
+    }
+}
+
+country_event = {
+    id = aoi_1880_opening.13
+    title = AOI_1880_OPENING_HOL_TITLE
+    desc = AOI_1880_OPENING_HOL_DESC
+    is_triggered_only = yes
+    trigger = {
+        original_tag = HOL
+        is_ai = no
+    }
+    option = {
+        name = AOI_1880_OPENING_HOL_A
+        set_country_flag = AOI_1880_HOL_CHOICE_A
+        add_political_power = 20
+        add_war_support = -0.015
+    }
+    option = {
+        name = AOI_1880_OPENING_HOL_B
+        set_country_flag = AOI_1880_HOL_CHOICE_B
+        navy_experience = 8
+        add_war_support = 0.01
+        add_political_power = -15
+    }
+}
+
+country_event = {
+    id = aoi_1880_opening.14
+    title = AOI_1880_OPENING_BEL_TITLE
+    desc = AOI_1880_OPENING_BEL_DESC
+    is_triggered_only = yes
+    trigger = {
+        original_tag = BEL
+        is_ai = no
+    }
+    option = {
+        name = AOI_1880_OPENING_BEL_A
+        set_country_flag = AOI_1880_BEL_CHOICE_A
+        add_stability = 0.02
+        add_political_power = -10
+    }
+    option = {
+        name = AOI_1880_OPENING_BEL_B
+        set_country_flag = AOI_1880_BEL_CHOICE_B
+        army_experience = 8
+        add_war_support = 0.015
+        add_political_power = -15
+    }
+}
+
+country_event = {
+    id = aoi_1880_opening.15
+    title = AOI_1880_OPENING_PER_TITLE
+    desc = AOI_1880_OPENING_PER_DESC
+    is_triggered_only = yes
+    trigger = {
+        original_tag = PER
+        is_ai = no
+    }
+    option = {
+        name = AOI_1880_OPENING_PER_A
+        set_country_flag = AOI_1880_PER_CHOICE_A
+        add_stability = 0.025
+        add_political_power = -15
+    }
+    option = {
+        name = AOI_1880_OPENING_PER_B
+        set_country_flag = AOI_1880_PER_CHOICE_B
+        add_political_power = 25
+        add_stability = -0.015
+    }
+}
+
+country_event = {
+    id = aoi_1880_opening.16
+    title = AOI_1880_OPENING_SIA_TITLE
+    desc = AOI_1880_OPENING_SIA_DESC
+    is_triggered_only = yes
+    trigger = {
+        original_tag = SIA
+        is_ai = no
+    }
+    option = {
+        name = AOI_1880_OPENING_SIA_A
+        set_country_flag = AOI_1880_SIA_CHOICE_A
+        add_political_power = 20
+        add_stability = -0.01
+    }
+    option = {
+        name = AOI_1880_OPENING_SIA_B
+        set_country_flag = AOI_1880_SIA_CHOICE_B
+        add_stability = 0.025
+        add_political_power = -15
+    }
+}
+
+country_event = {
+    id = aoi_1880_opening.17
+    title = AOI_1880_OPENING_XAF_TITLE
+    desc = AOI_1880_OPENING_XAF_DESC
+    is_triggered_only = yes
+    trigger = {
+        original_tag = XAF
+        is_ai = no
+    }
+    option = {
+        name = AOI_1880_OPENING_XAF_A
+        set_country_flag = AOI_1880_XAF_CHOICE_A
+        add_stability = 0.03
+        add_political_power = -15
+    }
+    option = {
+        name = AOI_1880_OPENING_XAF_B
+        set_country_flag = AOI_1880_XAF_CHOICE_B
+        army_experience = 10
+        add_war_support = 0.02
+        add_stability = -0.015
+    }
+}
+
+country_event = {
+    id = aoi_1880_opening.18
+    title = AOI_1880_OPENING_XNP_TITLE
+    desc = AOI_1880_OPENING_XNP_DESC
+    is_triggered_only = yes
+    trigger = {
+        original_tag = XNP
+        is_ai = no
+    }
+    option = {
+        name = AOI_1880_OPENING_XNP_A
+        set_country_flag = AOI_1880_XNP_CHOICE_A
+        add_stability = 0.025
+        add_political_power = -10
+    }
+    option = {
+        name = AOI_1880_OPENING_XNP_B
+        set_country_flag = AOI_1880_XNP_CHOICE_B
+        army_experience = 7
+        add_war_support = 0.015
+        add_political_power = -10
+    }
+}
+
+country_event = {
+    id = aoi_1880_opening.19
+    title = AOI_1880_OPENING_XTB_TITLE
+    desc = AOI_1880_OPENING_XTB_DESC
+    is_triggered_only = yes
+    trigger = {
+        original_tag = XTB
+        is_ai = no
+    }
+    option = {
+        name = AOI_1880_OPENING_XTB_A
+        set_country_flag = AOI_1880_XTB_CHOICE_A
+        add_stability = 0.03
+        add_political_power = -15
+    }
+    option = {
+        name = AOI_1880_OPENING_XTB_B
+        set_country_flag = AOI_1880_XTB_CHOICE_B
+        army_experience = 6
+        add_political_power = 10
+        add_stability = -0.01
+    }
+}
+

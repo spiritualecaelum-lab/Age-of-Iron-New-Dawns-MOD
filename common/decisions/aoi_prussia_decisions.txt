@@ -1,0 +1,55 @@
+# The Age of Iron — Prussian and world decisions
+NGC_order_investigation = {
+    NGC_search_royal_archives = {
+        icon = GFX_decision_generic_political_reform
+        cost = 25
+        available = { NOT = { has_country_flag = NGC_clue_1 } }
+        complete_effect = { country_event = { id = age_of_iron_prussia.10 } }
+        ai_will_do = { factor = 0 }
+    }
+    NGC_visit_antiquarian_society = {
+        icon = GFX_decision_generic_intelligence_exchange
+        cost = 25
+        available = { has_country_flag = NGC_clue_1 NOT = { has_country_flag = NGC_clue_2 } }
+        complete_effect = { country_event = { id = age_of_iron_prussia.11 } }
+        ai_will_do = { factor = 0 }
+    }
+    NGC_attend_midnight_lecture = {
+        icon = GFX_decision_generic_political_reform
+        cost = 30
+        available = { has_country_flag = NGC_clue_2 NOT = { has_country_flag = NGC_clue_3 } }
+        complete_effect = { country_event = { id = age_of_iron_prussia.12 } }
+        ai_will_do = { factor = 0 }
+    }
+    NGC_open_the_seven_seals = {
+        icon = GFX_decision_generic_intelligence_exchange
+        cost = 35
+        available = { has_country_flag = NGC_clue_3 NOT = { has_country_flag = NGC_order_uncovered } }
+        complete_effect = { country_event = { id = age_of_iron_prussia.13 } }
+        ai_will_do = { factor = 0 }
+    }
+}
+
+AOI_world_crises = {
+    AOI_convene_berlin_conference = {
+        icon = GFX_decision_generic_diplomatic_treaty
+        cost = 50
+        available = { date > 1883.1.1 has_global_flag = AOI_AFRICA_CRISIS_NOT_RESOLVED NOT = { has_global_flag = AOI_BERLIN_CONFERENCE_FIRED } }
+        complete_effect = { news_event = { id = age_of_iron.105 } }
+        ai_will_do = { factor = 0 }
+    }
+    AOI_sound_the_great_game = {
+        icon = GFX_decision_generic_diplomatic_treaty
+        cost = 35
+        available = { OR = { tag = XBR tag = XRU } NOT = { has_global_flag = AOI_GREAT_GAME_FIRED } }
+        complete_effect = { news_event = { id = age_of_iron.103 } }
+        ai_will_do = { factor = 0 }
+    }
+    AOI_challenge_the_mandate = {
+        icon = GFX_decision_generic_political_reform
+        cost = 35
+        available = { tag = XQG has_stability < 0.45 NOT = { has_global_flag = AOI_QING_CRISIS_FIRED } }
+        complete_effect = { news_event = { id = age_of_iron.102 } }
+        ai_will_do = { factor = 0 }
+    }
+}

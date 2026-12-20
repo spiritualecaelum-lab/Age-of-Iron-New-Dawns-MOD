@@ -1,0 +1,970 @@
+focus_tree = {
+    id = AOI_NGC_focus_tree
+    default = no
+    country = { factor = 0 modifier = { add = 100 tag = NGC } }
+    continuous_focus_position = { x = 70 y = 40 }
+    focus = {
+        id = NGC_unfinished_nation
+        icon = GFX_AOI_FOCUS_NGC_unfinished_nation
+        x = 15
+        y = 0
+        cost = 5
+        completion_reward = {
+            add_political_power = 50
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = NGC_crown_and_confederation
+        icon = GFX_AOI_FOCUS_NGC_crown_and_confederation
+        x = 15
+        y = 1
+        cost = 5
+        prerequisite = {
+            focus = NGC_unfinished_nation
+        }
+        completion_reward = {
+            add_political_power = 35
+        }
+    }
+    focus = {
+        id = NGC_bismarcks_majority
+        icon = GFX_AOI_FOCUS_NGC_bismarcks_majority
+        x = 15
+        y = 2
+        cost = 5
+        prerequisite = {
+            focus = NGC_crown_and_confederation
+        }
+        completion_reward = {
+            add_political_power = 30
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = NGC_southern_question
+        icon = GFX_AOI_FOCUS_NGC_southern_question
+        x = 15
+        y = 3
+        cost = 5
+        prerequisite = {
+            focus = NGC_bismarcks_majority
+        }
+        completion_reward = {
+            add_political_power = 25
+            set_country_flag = NGC_southern_question_open
+        }
+    }
+    focus = {
+        id = NGC_social_question
+        icon = GFX_AOI_FOCUS_NGC_social_question
+        x = 15
+        y = 4
+        cost = 5
+        prerequisite = {
+            focus = NGC_southern_question
+        }
+        completion_reward = {
+            add_political_power = 25
+            set_country_flag = NGC_social_question_open
+        }
+    }
+    focus = {
+        id = NGC_future_of_germany
+        icon = GFX_AOI_FOCUS_NGC_future_of_germany
+        x = 15
+        y = 5
+        cost = 5
+        prerequisite = {
+            focus = NGC_social_question
+        }
+        completion_reward = {
+            add_political_power = 25
+            set_country_flag = NGC_political_paths_open
+        }
+    }
+    focus = {
+        id = NGC_german_question
+        icon = GFX_AOI_FOCUS_NGC_german_question
+        x = 0
+        y = 6
+        cost = 5
+        prerequisite = {
+            focus = NGC_future_of_germany
+        }
+        mutually_exclusive = {
+            focus = NGC_liberal_opposition
+            focus = NGC_republican_clubs
+            focus = NGC_state_above_parliament
+            focus = NGC_banned_party
+            focus = NGC_midnight_cabinet
+        }
+        completion_reward = {
+            add_political_power = 25
+            set_country_flag = NGC_path_imperialism
+        }
+    }
+    focus = {
+        id = NGC_princes_of_germany
+        icon = GFX_AOI_FOCUS_NGC_princes_of_germany
+        x = 0
+        y = 7
+        cost = 5
+        prerequisite = {
+            focus = NGC_german_question
+        }
+        completion_reward = {
+            add_political_power = 35
+        }
+    }
+    focus = {
+        id = NGC_crown_for_all
+        icon = GFX_AOI_FOCUS_NGC_crown_for_all
+        x = 0
+        y = 8
+        cost = 10
+        prerequisite = {
+            focus = NGC_princes_of_germany
+        }
+        completion_reward = {
+            add_war_support = 0.02
+        }
+    }
+    focus = {
+        id = NGC_federal_compromise
+        icon = GFX_AOI_FOCUS_NGC_federal_compromise
+        x = 0
+        y = 9
+        cost = 10
+        prerequisite = {
+            focus = NGC_crown_for_all
+        }
+        completion_reward = {
+            add_stability = 0.03
+        }
+    }
+    focus = {
+        id = NGC_southern_accession
+        icon = GFX_AOI_FOCUS_NGC_southern_accession
+        x = 0
+        y = 10
+        cost = 10
+        prerequisite = {
+            focus = NGC_federal_compromise
+        }
+        completion_reward = {
+            add_political_power = 50
+            set_country_flag = NGC_unification_negotiations
+        }
+    }
+    focus = {
+        id = NGC_imperial_proclamation
+        icon = GFX_AOI_FOCUS_NGC_imperial_proclamation
+        x = 0
+        y = 11
+        cost = 10
+        prerequisite = {
+            focus = NGC_southern_accession
+        }
+        completion_reward = {
+            # Bring the South German League into the new German Empire and preserve its territory as core land.
+            SGL = { every_owned_state = { add_core_of = NGC } }
+            annex_country = { target = SGL transfer_troops = yes }
+            set_capital = { state = 64 remember_old_capital = no }
+            set_cosmetic_tag = NGC_GER
+            set_politics = { ruling_party = imperialism elections_allowed = no }
+            add_stability = 0.05
+            add_war_support = 0.05
+            news_event = { id = age_of_iron.101 }
+        }
+    }
+    focus = {
+        id = NGC_liberal_opposition
+        icon = GFX_AOI_FOCUS_NGC_liberal_opposition
+        x = 6
+        y = 6
+        cost = 5
+        prerequisite = {
+            focus = NGC_future_of_germany
+        }
+        mutually_exclusive = {
+            focus = NGC_german_question
+            focus = NGC_republican_clubs
+            focus = NGC_state_above_parliament
+            focus = NGC_banned_party
+            focus = NGC_midnight_cabinet
+        }
+        completion_reward = {
+            add_political_power = 25
+            set_country_flag = NGC_path_constitution
+        }
+    }
+    focus = {
+        id = NGC_reichstag_authority
+        icon = GFX_AOI_FOCUS_NGC_reichstag_authority
+        x = 6
+        y = 7
+        cost = 5
+        prerequisite = {
+            focus = NGC_liberal_opposition
+        }
+        completion_reward = {
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = NGC_crown_limits
+        icon = GFX_AOI_FOCUS_NGC_crown_limits
+        x = 6
+        y = 8
+        cost = 10
+        prerequisite = {
+            focus = NGC_reichstag_authority
+        }
+        completion_reward = {
+            add_political_power = 35
+        }
+    }
+    focus = {
+        id = NGC_federal_convention
+        icon = GFX_AOI_FOCUS_NGC_federal_convention
+        x = 6
+        y = 9
+        cost = 10
+        prerequisite = {
+            focus = NGC_crown_limits
+        }
+        completion_reward = {
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = NGC_equality_states
+        icon = GFX_AOI_FOCUS_NGC_equality_states
+        x = 6
+        y = 10
+        cost = 10
+        prerequisite = {
+            focus = NGC_federal_convention
+        }
+        completion_reward = {
+            add_political_power = 35
+        }
+    }
+    focus = {
+        id = NGC_federal_compact
+        icon = GFX_AOI_FOCUS_NGC_federal_compact
+        x = 6
+        y = 11
+        cost = 10
+        prerequisite = {
+            focus = NGC_equality_states
+        }
+        completion_reward = {
+            set_politics = { ruling_party = constitutional_democracy elections_allowed = yes }
+            add_stability = 0.08
+            add_political_power = 50
+        }
+    }
+    focus = {
+        id = NGC_republican_clubs
+        icon = GFX_AOI_FOCUS_NGC_republican_clubs
+        x = 12
+        y = 6
+        cost = 5
+        prerequisite = {
+            focus = NGC_future_of_germany
+        }
+        mutually_exclusive = {
+            focus = NGC_german_question
+            focus = NGC_liberal_opposition
+            focus = NGC_state_above_parliament
+            focus = NGC_banned_party
+            focus = NGC_midnight_cabinet
+        }
+        completion_reward = {
+            add_political_power = 25
+            set_country_flag = NGC_path_republic
+        }
+    }
+    focus = {
+        id = NGC_question_crown
+        icon = GFX_AOI_FOCUS_NGC_question_crown
+        x = 12
+        y = 7
+        cost = 5
+        prerequisite = {
+            focus = NGC_republican_clubs
+        }
+        completion_reward = {
+            add_stability = -0.02
+            add_war_support = 0.03
+        }
+    }
+    focus = {
+        id = NGC_march_people
+        icon = GFX_AOI_FOCUS_NGC_march_people
+        x = 12
+        y = 8
+        cost = 10
+        prerequisite = {
+            focus = NGC_question_crown
+        }
+        completion_reward = {
+            add_political_power = 50
+        }
+    }
+    focus = {
+        id = NGC_national_convention
+        icon = GFX_AOI_FOCUS_NGC_national_convention
+        x = 12
+        y = 9
+        cost = 10
+        prerequisite = {
+            focus = NGC_march_people
+        }
+        completion_reward = {
+            add_stability = 0.03
+        }
+    }
+    focus = {
+        id = NGC_fate_prussian_army
+        icon = GFX_AOI_FOCUS_NGC_fate_prussian_army
+        x = 12
+        y = 10
+        cost = 10
+        prerequisite = {
+            focus = NGC_national_convention
+        }
+        completion_reward = {
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = NGC_republican_constitution
+        icon = GFX_AOI_FOCUS_NGC_republican_constitution
+        x = 12
+        y = 11
+        cost = 10
+        prerequisite = {
+            focus = NGC_fate_prussian_army
+        }
+        completion_reward = {
+            set_politics = { ruling_party = republic elections_allowed = yes }
+            add_stability = 0.06
+            add_political_power = 50
+        }
+    }
+    focus = {
+        id = NGC_state_above_parliament
+        icon = GFX_AOI_FOCUS_NGC_state_above_parliament
+        x = 18
+        y = 6
+        cost = 5
+        prerequisite = {
+            focus = NGC_future_of_germany
+        }
+        mutually_exclusive = {
+            focus = NGC_german_question
+            focus = NGC_liberal_opposition
+            focus = NGC_republican_clubs
+            focus = NGC_banned_party
+            focus = NGC_midnight_cabinet
+        }
+        completion_reward = {
+            add_political_power = 25
+            set_country_flag = NGC_path_despotism
+        }
+    }
+    focus = {
+        id = NGC_emergency_powers
+        icon = GFX_AOI_FOCUS_NGC_emergency_powers
+        x = 18
+        y = 7
+        cost = 5
+        prerequisite = {
+            focus = NGC_state_above_parliament
+        }
+        completion_reward = {
+            add_political_power = 35
+            add_stability = -0.02
+        }
+    }
+    focus = {
+        id = NGC_military_settlement
+        icon = GFX_AOI_FOCUS_NGC_military_settlement
+        x = 18
+        y = 8
+        cost = 10
+        prerequisite = {
+            focus = NGC_emergency_powers
+        }
+        completion_reward = {
+            army_experience = 15
+        }
+    }
+    focus = {
+        id = NGC_iron_administration
+        icon = GFX_AOI_FOCUS_NGC_iron_administration
+        x = 18
+        y = 9
+        cost = 10
+        prerequisite = {
+            focus = NGC_military_settlement
+        }
+        completion_reward = {
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = NGC_dissolve_opposition
+        icon = GFX_AOI_FOCUS_NGC_dissolve_opposition
+        x = 18
+        y = 10
+        cost = 10
+        prerequisite = {
+            focus = NGC_iron_administration
+        }
+        completion_reward = {
+            add_war_support = 0.05
+        }
+    }
+    focus = {
+        id = NGC_national_state
+        icon = GFX_AOI_FOCUS_NGC_national_state
+        x = 18
+        y = 11
+        cost = 10
+        prerequisite = {
+            focus = NGC_dissolve_opposition
+        }
+        completion_reward = {
+            set_politics = { ruling_party = nationalism_despotism elections_allowed = no }
+            add_stability = 0.04
+            add_war_support = 0.05
+        }
+    }
+    focus = {
+        id = NGC_banned_party
+        icon = GFX_AOI_FOCUS_NGC_banned_party
+        x = 24
+        y = 6
+        cost = 5
+        prerequisite = {
+            focus = NGC_future_of_germany
+        }
+        mutually_exclusive = {
+            focus = NGC_german_question
+            focus = NGC_liberal_opposition
+            focus = NGC_republican_clubs
+            focus = NGC_state_above_parliament
+            focus = NGC_midnight_cabinet
+        }
+        completion_reward = {
+            add_political_power = 25
+            set_country_flag = NGC_path_socialism
+        }
+    }
+    focus = {
+        id = NGC_red_silesia
+        icon = GFX_AOI_FOCUS_NGC_red_silesia
+        x = 24
+        y = 7
+        cost = 5
+        prerequisite = {
+            focus = NGC_banned_party
+        }
+        completion_reward = {
+            add_stability = -0.02
+        }
+    }
+    focus = {
+        id = NGC_ruhr_organises
+        icon = GFX_AOI_FOCUS_NGC_ruhr_organises
+        x = 24
+        y = 8
+        cost = 10
+        prerequisite = {
+            focus = NGC_red_silesia
+        }
+        completion_reward = {
+            add_political_power = 35
+        }
+    }
+    focus = {
+        id = NGC_peoples_congress
+        icon = GFX_AOI_FOCUS_NGC_peoples_congress
+        x = 24
+        y = 9
+        cost = 10
+        prerequisite = {
+            focus = NGC_ruhr_organises
+        }
+        completion_reward = {
+            add_war_support = 0.03
+        }
+    }
+    focus = {
+        id = NGC_soldiers_question
+        icon = GFX_AOI_FOCUS_NGC_soldiers_question
+        x = 24
+        y = 10
+        cost = 10
+        prerequisite = {
+            focus = NGC_peoples_congress
+        }
+        completion_reward = {
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = NGC_workers_republic
+        icon = GFX_AOI_FOCUS_NGC_workers_republic
+        x = 24
+        y = 11
+        cost = 10
+        prerequisite = {
+            focus = NGC_soldiers_question
+        }
+        completion_reward = {
+            set_politics = { ruling_party = socialism elections_allowed = no }
+            add_stability = 0.03
+            add_political_power = 50
+        }
+    }
+    focus = {
+        id = NGC_midnight_cabinet
+        icon = GFX_AOI_FOCUS_NGC_midnight_cabinet
+        x = 33
+        y = 6
+        cost = 10
+        prerequisite = {
+            focus = NGC_future_of_germany
+        }
+        mutually_exclusive = {
+            focus = NGC_german_question
+            focus = NGC_liberal_opposition
+            focus = NGC_republican_clubs
+            focus = NGC_state_above_parliament
+            focus = NGC_banned_party
+        }
+        available = { has_country_flag = NGC_order_uncovered }
+        completion_reward = {
+            add_political_power = 20
+            set_country_flag = NGC_path_esotericism
+        }
+    }
+    focus = {
+        id = NGC_northern_star
+        icon = GFX_AOI_FOCUS_NGC_northern_star
+        x = 33
+        y = 7
+        cost = 10
+        prerequisite = {
+            focus = NGC_midnight_cabinet
+        }
+        available = { has_country_flag = NGC_order_uncovered }
+        completion_reward = {
+            add_stability = -0.03
+        }
+    }
+    focus = {
+        id = NGC_seven_chambers
+        icon = GFX_AOI_FOCUS_NGC_seven_chambers
+        x = 33
+        y = 8
+        cost = 10
+        prerequisite = {
+            focus = NGC_northern_star
+        }
+        available = { has_country_flag = NGC_order_uncovered }
+        completion_reward = {
+            add_political_power = 30
+        }
+    }
+    focus = {
+        id = NGC_boreal_doctrine
+        icon = GFX_AOI_FOCUS_NGC_boreal_doctrine
+        x = 33
+        y = 9
+        cost = 10
+        prerequisite = {
+            focus = NGC_seven_chambers
+        }
+        available = { has_country_flag = NGC_order_uncovered }
+        completion_reward = {
+            add_war_support = 0.03
+        }
+    }
+    focus = {
+        id = NGC_astral_bureau
+        icon = GFX_AOI_FOCUS_NGC_astral_bureau
+        x = 33
+        y = 10
+        cost = 10
+        prerequisite = {
+            focus = NGC_boreal_doctrine
+        }
+        available = { has_country_flag = NGC_order_uncovered }
+        completion_reward = {
+            add_ideas = NGC_boreal_institutions
+        }
+    }
+    focus = {
+        id = NGC_iron_monasteries
+        icon = GFX_AOI_FOCUS_NGC_iron_monasteries
+        x = 33
+        y = 11
+        cost = 10
+        prerequisite = {
+            focus = NGC_astral_bureau
+        }
+        available = { has_country_flag = NGC_order_uncovered }
+        completion_reward = {
+            add_ideas = NGC_boreal_industry
+        }
+    }
+    focus = {
+        id = NGC_northern_revelation
+        icon = GFX_AOI_FOCUS_NGC_northern_revelation
+        x = 33
+        y = 12
+        cost = 10
+        prerequisite = {
+            focus = NGC_iron_monasteries
+        }
+        available = { has_country_flag = NGC_order_uncovered }
+        completion_reward = {
+            set_politics = { ruling_party = esotericism elections_allowed = no }
+            add_stability = 0.03
+            news_event = { id = age_of_iron.104 }
+        }
+    }
+    focus = {
+        id = NGC_industrial_question
+        icon = GFX_AOI_FOCUS_NGC_industrial_question
+        x = 39
+        y = 6
+        cost = 5
+        prerequisite = {
+            focus = NGC_future_of_germany
+        }
+        completion_reward = {
+            add_political_power = 25
+        }
+    }
+    focus = {
+        id = NGC_ruhr_expansion
+        icon = GFX_AOI_FOCUS_NGC_ruhr_expansion
+        x = 39
+        y = 7
+        cost = 5
+        prerequisite = {
+            focus = NGC_industrial_question
+        }
+        completion_reward = {
+            random_owned_controlled_state = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+        }
+    }
+    focus = {
+        id = NGC_silesian_coal
+        icon = GFX_AOI_FOCUS_NGC_silesian_coal
+        x = 39
+        y = 8
+        cost = 10
+        prerequisite = {
+            focus = NGC_ruhr_expansion
+        }
+        completion_reward = {
+            add_political_power = 15
+        }
+    }
+    focus = {
+        id = NGC_krupp_partnership
+        icon = GFX_AOI_FOCUS_NGC_krupp_partnership
+        x = 39
+        y = 9
+        cost = 10
+        prerequisite = {
+            focus = NGC_silesian_coal
+        }
+        completion_reward = {
+            random_owned_controlled_state = { add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+        }
+    }
+    focus = {
+        id = NGC_national_railway
+        icon = GFX_AOI_FOCUS_NGC_national_railway
+        x = 39
+        y = 10
+        cost = 10
+        prerequisite = {
+            focus = NGC_krupp_partnership
+        }
+        completion_reward = {
+            random_owned_controlled_state = { add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+        }
+    }
+    focus = {
+        id = NGC_chemical_industry
+        icon = GFX_AOI_FOCUS_NGC_chemical_industry
+        x = 39
+        y = 11
+        cost = 10
+        prerequisite = {
+            focus = NGC_national_railway
+        }
+        completion_reward = {
+            add_research_slot = 1
+        }
+    }
+    focus = {
+        id = NGC_telegraph_network
+        icon = GFX_AOI_FOCUS_NGC_telegraph_network
+        x = 39
+        y = 12
+        cost = 10
+        prerequisite = {
+            focus = NGC_chemical_industry
+        }
+        completion_reward = {
+            add_political_power = 40
+        }
+    }
+    focus = {
+        id = NGC_great_industrial_works
+        icon = GFX_AOI_FOCUS_NGC_great_industrial_works
+        x = 39
+        y = 13
+        cost = 10
+        prerequisite = {
+            focus = NGC_telegraph_network
+        }
+        completion_reward = {
+            random_owned_controlled_state = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+        }
+    }
+    focus = {
+        id = NGC_general_staff
+        icon = GFX_AOI_FOCUS_NGC_general_staff
+        x = 45
+        y = 6
+        cost = 5
+        prerequisite = {
+            focus = NGC_future_of_germany
+        }
+        completion_reward = {
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = NGC_kriegsakademie
+        icon = GFX_AOI_FOCUS_NGC_kriegsakademie
+        x = 45
+        y = 7
+        cost = 5
+        prerequisite = {
+            focus = NGC_general_staff
+        }
+        completion_reward = {
+            add_ideas = NGC_officer_academy
+        }
+    }
+    focus = {
+        id = NGC_infantry_question
+        icon = GFX_AOI_FOCUS_NGC_infantry_question
+        x = 45
+        y = 8
+        cost = 10
+        prerequisite = {
+            focus = NGC_kriegsakademie
+        }
+        completion_reward = {
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = NGC_mauser_standard
+        icon = GFX_AOI_FOCUS_NGC_mauser_standard
+        x = 45
+        y = 9
+        cost = 10
+        prerequisite = {
+            focus = NGC_infantry_question
+        }
+        completion_reward = {
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = NGC_artillery_commission
+        icon = GFX_AOI_FOCUS_NGC_artillery_commission
+        x = 45
+        y = 10
+        cost = 10
+        prerequisite = {
+            focus = NGC_mauser_standard
+        }
+        completion_reward = {
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = NGC_railway_mobilisation
+        icon = GFX_AOI_FOCUS_NGC_railway_mobilisation
+        x = 45
+        y = 11
+        cost = 10
+        prerequisite = {
+            focus = NGC_artillery_commission
+        }
+        completion_reward = {
+            army_experience = 10
+        }
+    }
+    focus = {
+        id = NGC_cavalry_tradition
+        icon = GFX_AOI_FOCUS_NGC_cavalry_tradition
+        x = 45
+        y = 12
+        cost = 10
+        prerequisite = {
+            focus = NGC_railway_mobilisation
+        }
+        completion_reward = {
+            add_war_support = 0.02
+        }
+    }
+    focus = {
+        id = NGC_army_future
+        icon = GFX_AOI_FOCUS_NGC_army_future
+        x = 45
+        y = 13
+        cost = 10
+        prerequisite = {
+            focus = NGC_cavalry_tradition
+        }
+        completion_reward = {
+            army_experience = 25
+        }
+    }
+    focus = {
+        id = NGC_north_sea_ambition
+        icon = GFX_AOI_FOCUS_NGC_north_sea_ambition
+        x = 51
+        y = 6
+        cost = 5
+        prerequisite = {
+            focus = NGC_future_of_germany
+        }
+        completion_reward = {
+            add_political_power = 25
+        }
+    }
+    focus = {
+        id = NGC_colonial_debate
+        icon = GFX_AOI_FOCUS_NGC_colonial_debate
+        x = 51
+        y = 7
+        cost = 5
+        prerequisite = {
+            focus = NGC_north_sea_ambition
+        }
+        completion_reward = {
+            set_country_flag = NGC_colonial_debate
+        }
+    }
+    focus = {
+        id = NGC_place_among_empires
+        icon = GFX_AOI_FOCUS_NGC_place_among_empires
+        x = 51
+        y = 8
+        cost = 10
+        prerequisite = {
+            focus = NGC_colonial_debate
+        }
+        completion_reward = {
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = NGC_african_question
+        icon = GFX_AOI_FOCUS_NGC_african_question
+        x = 51
+        y = 9
+        cost = 10
+        prerequisite = {
+            focus = NGC_place_among_empires
+        }
+        completion_reward = {
+            add_political_power = 35
+        }
+    }
+    focus = {
+        id = NGC_commercial_missions
+        icon = GFX_AOI_FOCUS_NGC_commercial_missions
+        x = 51
+        y = 10
+        cost = 10
+        prerequisite = {
+            focus = NGC_african_question
+        }
+        completion_reward = {
+            add_ideas = NGC_overseas_commerce
+        }
+    }
+    focus = {
+        id = NGC_global_reich
+        icon = GFX_AOI_FOCUS_NGC_global_reich
+        x = 51
+        y = 11
+        cost = 10
+        prerequisite = {
+            focus = NGC_commercial_missions
+        }
+        completion_reward = {
+            add_war_support = 0.03
+        }
+    }
+    focus = {
+        id = NGC_watch_the_crown
+        icon = GFX_AOI_FOCUS_NGC_watch_the_crown
+        x = 57
+        y = 6
+        cost = 5
+        prerequisite = {
+            focus = NGC_future_of_germany
+        }
+        completion_reward = {
+            set_country_flag = NGC_watch_succession
+            add_political_power = 25
+        }
+    }
+    focus = {
+        id = NGC_friedrich_question
+        icon = GFX_AOI_FOCUS_NGC_friedrich_question
+        x = 57
+        y = 7
+        cost = 5
+        prerequisite = {
+            focus = NGC_watch_the_crown
+        }
+        completion_reward = {
+            add_stability = 0.02
+        }
+    }
+    focus = {
+        id = NGC_prepare_regency
+        icon = GFX_AOI_FOCUS_NGC_prepare_regency
+        x = 57
+        y = 8
+        cost = 10
+        prerequisite = {
+            focus = NGC_friedrich_question
+        }
+        completion_reward = {
+            army_experience = 10
+            set_country_flag = NGC_regency_prepared
+        }
+    }
+}

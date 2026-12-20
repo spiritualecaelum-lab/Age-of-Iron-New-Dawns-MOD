@@ -1,0 +1,205 @@
+ideologies = {
+    imperialism = {
+        color = { 152 45 50 }
+
+        types = {
+            dynastic_imperialism = { color = { 152 45 50 } }
+            absolutist_imperialism = { color = { 152 45 50 } }
+            colonial_imperialism = { color = { 152 45 50 } }
+            imperial_federalism = { color = { 152 45 50 } }
+            restorationist_imperialism = { color = { 152 45 50 } }
+        }
+        rules = {
+            can_create_collaboration_government = yes
+            can_declare_war_on_same_ideology = yes
+            can_force_government = yes
+            can_send_volunteers = yes
+            can_puppet = yes
+            can_lower_tension = no
+            can_only_justify_war_on_threat_country = no
+            can_guarantee_other_ideologies = no
+        }
+        can_collaborate = yes
+        ai_fascist = yes
+    }
+    constitutional_democracy = {
+        color = { 52 118 170 }
+
+        types = {
+            classical_liberalism = { color = { 52 118 170 } }
+            conservative_parliamentarism = { color = { 52 118 170 } }
+            constitutional_monarchism = { color = { 52 118 170 } }
+            democratic_reformism = { color = { 52 118 170 } }
+            federal_democracy = { color = { 52 118 170 } }
+        }
+        rules = {
+            can_create_collaboration_government = no
+            can_declare_war_on_same_ideology = no
+            can_force_government = yes
+            can_send_volunteers = no
+            can_puppet = no
+            can_lower_tension = yes
+            can_only_justify_war_on_threat_country = yes
+            can_guarantee_other_ideologies = yes
+        }
+        can_host_government_in_exile = yes
+        ai_democratic = yes
+    }
+    republic = {
+        color = { 37 147 138 }
+
+        types = {
+            civic_republicanism = { color = { 37 147 138 } }
+            radical_republicanism = { color = { 37 147 138 } }
+            oligarchic_republicanism = { color = { 37 147 138 } }
+            revolutionary_republicanism = { color = { 37 147 138 } }
+            popular_republicanism = { color = { 37 147 138 } }
+        }
+        rules = {
+            can_create_collaboration_government = no
+            can_declare_war_on_same_ideology = no
+            can_force_government = yes
+            can_send_volunteers = no
+            can_puppet = no
+            can_lower_tension = yes
+            can_only_justify_war_on_threat_country = yes
+            can_guarantee_other_ideologies = yes
+        }
+        can_host_government_in_exile = yes
+        ai_democratic = yes
+    }
+    nationalism_despotism = {
+        color = { 166 91 45 }
+
+        types = {
+            military_despotism = { color = { 166 91 45 } }
+            personalist_autocracy = { color = { 166 91 45 } }
+            bonapartism = { color = { 166 91 45 } }
+            revolutionary_nationalism = { color = { 166 91 45 } }
+            caesarism = { color = { 166 91 45 } }
+        }
+        rules = {
+            can_create_collaboration_government = yes
+            can_declare_war_on_same_ideology = yes
+            can_force_government = yes
+            can_send_volunteers = yes
+            can_puppet = yes
+            can_lower_tension = no
+            can_only_justify_war_on_threat_country = no
+            can_guarantee_other_ideologies = no
+        }
+        can_collaborate = yes
+        ai_fascist = yes
+    }
+    socialism = {
+        color = { 182 50 72 }
+
+        types = {
+            utopian_socialism = { color = { 182 50 72 } }
+            marxian_socialism = { color = { 182 50 72 } }
+            revolutionary_socialism = { color = { 182 50 72 } }
+            cooperative_socialism = { color = { 182 50 72 } }
+            anarchist_communalism = { color = { 182 50 72 } }
+        }
+        rules = {
+            can_create_collaboration_government = yes
+            can_declare_war_on_same_ideology = yes
+            can_force_government = yes
+            can_send_volunteers = yes
+            can_puppet = yes
+            can_lower_tension = no
+            can_only_justify_war_on_threat_country = no
+            can_guarantee_other_ideologies = no
+        }
+        can_collaborate = yes
+        ai_communist = yes
+    }
+    esotericism = {
+        color = { 117 80 164 }
+
+        types = {
+            hermeticism = { color = { 117 80 164 } }
+            theosophical_mysticism = { color = { 117 80 164 } }
+            rosicrucianism = { color = { 117 80 164 } }
+            national_mysticism = { color = { 117 80 164 } }
+            spiritualist_ascendancy = { color = { 117 80 164 } }
+        }
+        rules = {
+            can_create_collaboration_government = yes
+            can_declare_war_on_same_ideology = yes
+            can_force_government = yes
+            can_send_volunteers = no
+            can_puppet = yes
+            can_lower_tension = no
+            can_only_justify_war_on_threat_country = no
+            can_guarantee_other_ideologies = no
+        }
+        ai_neutral = yes
+    }
+    theocratic = {
+        color = { 176 139 53 }
+
+        types = {
+            clerical_monarchy = { color = { 176 139 53 } }
+            orthodox_theocracy = { color = { 176 139 53 } }
+            islamic_caliphism = { color = { 176 139 53 } }
+            millenarianism = { color = { 176 139 53 } }
+            sacred_traditionalism = { color = { 176 139 53 } }
+        }
+        rules = {
+            can_create_collaboration_government = yes
+            can_declare_war_on_same_ideology = yes
+            can_force_government = yes
+            can_send_volunteers = no
+            can_puppet = yes
+            can_lower_tension = no
+            can_only_justify_war_on_threat_country = no
+            can_guarantee_other_ideologies = no
+        }
+        ai_neutral = yes
+    }
+    heavenly = {
+        color = { 38 127 118 }
+
+        types = {
+            imperial_orthodoxy = { color = { 38 127 118 } }
+            confucian_mandate = { color = { 38 127 118 } }
+            self_strengthening_mandate = { color = { 38 127 118 } }
+            celestial_restoration = { color = { 38 127 118 } }
+            great_harmony = { color = { 38 127 118 } }
+        }
+        rules = {
+            can_create_collaboration_government = yes
+            can_declare_war_on_same_ideology = yes
+            can_force_government = yes
+            can_send_volunteers = no
+            can_puppet = yes
+            can_lower_tension = no
+            can_only_justify_war_on_threat_country = no
+            can_guarantee_other_ideologies = no
+        }
+        ai_neutral = yes
+    }
+    tribal_confederation = {
+        color = { 101 125 66 }
+
+        types = {
+            clan_confederacy = { color = { 101 125 66 } }
+            tribal_monarchy = { color = { 101 125 66 } }
+            warrior_confederation = { color = { 101 125 66 } }
+            council_of_elders = { color = { 101 125 66 } }
+            nomadic_confederation = { color = { 101 125 66 } }
+        }
+        rules = {
+            can_create_collaboration_government = yes
+            can_declare_war_on_same_ideology = yes
+            can_force_government = yes
+            can_send_volunteers = no
+            can_puppet = yes
+            can_lower_tension = no
+            can_only_justify_war_on_threat_country = no
+            can_guarantee_other_ideologies = no
+        }
+        ai_neutral = yes
+    }
+}

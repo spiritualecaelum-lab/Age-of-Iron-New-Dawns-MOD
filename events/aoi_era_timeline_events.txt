@@ -1,0 +1,84 @@
+# The Age of Iron: campaign chronology and milestone superevents.
+add_namespace = aoi_era
+
+news_event = {
+    id = aoi_era.1
+    title = AOI_ERA_1894_TITLE
+    desc = AOI_ERA_1894_DESC
+    picture = GFX_AOI_ERA_EAST_ASIA
+    is_triggered_only = yes
+    major = yes
+    immediate = {
+        set_global_flag = AOI_ERA_1894_RESOLVED
+        play_song = "aoi_mandate_of_heaven"
+    }
+    option = { name = AOI_EVENT_ACKNOWLEDGE }
+}
+
+news_event = {
+    id = aoi_era.2
+    title = AOI_ERA_1904_TITLE
+    desc = AOI_ERA_1904_DESC
+    picture = GFX_AOI_SUPEREVENT_GREAT_GAME
+    is_triggered_only = yes
+    major = yes
+    immediate = {
+        set_global_flag = AOI_ERA_1904_RESOLVED
+        play_song = "aoi_great_game"
+    }
+    option = { name = AOI_EVENT_ACKNOWLEDGE }
+}
+
+news_event = {
+    id = aoi_era.3
+    title = AOI_ERA_1914_TITLE
+    desc = AOI_ERA_1914_DESC
+    picture = GFX_AOI_SUPEREVENT_GERMAN_UNIFICATION
+    is_triggered_only = yes
+    major = yes
+    immediate = {
+        set_global_flag = AOI_ERA_1914_RESOLVED
+        play_song = "aoi_german_unification"
+    }
+    option = { name = AOI_EVENT_ACKNOWLEDGE }
+}
+
+news_event = {
+    id = aoi_era.4
+    title = AOI_ERA_1929_TITLE
+    desc = AOI_ERA_1929_DESC
+    picture = GFX_AOI_SUPEREVENT_AGE_OF_IRON
+    is_triggered_only = yes
+    major = yes
+    immediate = {
+        set_global_flag = AOI_ERA_1929_RESOLVED
+        play_song = "aoi_age_of_iron_theme"
+        every_country = { add_stability = -0.02 add_political_power = -10 }
+    }
+    option = { name = AOI_EVENT_ACKNOWLEDGE }
+}
+
+news_event = {
+    id = aoi_era.5
+    title = AOI_ERA_1940_TITLE
+    desc = AOI_ERA_1940_DESC
+    picture = GFX_AOI_SUPEREVENT_BOREAL
+    is_triggered_only = yes
+    major = yes
+    immediate = {
+        set_global_flag = AOI_ERA_1940_RESOLVED
+        play_song = "aoi_boreal_revelation"
+    }
+    option = { name = AOI_EVENT_ACKNOWLEDGE }
+}
+
+news_event = {
+    id = aoi_era.6
+    title = AOI_ERA_1948_TITLE
+    desc = AOI_ERA_1948_DESC
+    picture = GFX_AOI_SUPEREVENT_AGE_OF_IRON
+    is_triggered_only = yes
+    major = yes
+    immediate = { set_global_flag = AOI_ERA_1948_RESOLVED }
+    option = { name = AOI_EVENT_ACKNOWLEDGE }
+}

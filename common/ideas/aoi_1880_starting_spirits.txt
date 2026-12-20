@@ -1,0 +1,72 @@
+ideas = {
+    country = {
+        aoi_xbr_empire_of_shipping = {
+            picture = aoi_xbr_empire_of_shipping
+            modifier = { trade_opinion_factor = 0.08 consumer_goods_factor = 0.03 }
+        }
+        aoi_xfr_republic_under_test = {
+            picture = aoi_xfr_republic_under_test
+            modifier = { political_power_gain = 0.1 stability_factor = -0.03 }
+        }
+        aoi_xru_emancipation_legacy = {
+            picture = aoi_xru_emancipation_legacy
+            modifier = { production_speed_infrastructure_factor = 0.05 political_power_factor = -0.04 }
+        }
+        aoi_xah_dual_compromise = {
+            picture = aoi_xah_dual_compromise
+            modifier = { stability_factor = 0.04 political_power_factor = -0.06 }
+        }
+        aoi_xot_debt_and_reform = {
+            picture = aoi_xot_debt_and_reform
+            modifier = { consumer_goods_factor = 0.04 production_speed_infrastructure_factor = 0.05 }
+        }
+        aoi_xqg_self_strengthening = {
+            picture = aoi_xqg_self_strengthening
+            modifier = { research_speed_factor = 0.03 political_power_factor = -0.04 }
+        }
+        aoi_xjp_meiji_transition = {
+            picture = aoi_xjp_meiji_transition
+            modifier = { research_speed_factor = 0.035 stability_factor = -0.02 }
+        }
+        aoi_ita_unification_dividend = {
+            picture = aoi_ita_unification_dividend
+            modifier = { production_speed_infrastructure_factor = 0.06 political_power_factor = -0.03 }
+        }
+        aoi_spr_restoration_bargain = {
+            picture = aoi_spr_restoration_bargain
+            modifier = { stability_factor = 0.035 political_power_factor = -0.035 }
+        }
+        aoi_swe_union_balance = {
+            picture = aoi_swe_union_balance
+            modifier = { stability_factor = 0.025 political_power_factor = -0.025 }
+        }
+        aoi_hol_maritime_ledger = {
+            picture = aoi_hol_maritime_ledger
+            modifier = { trade_opinion_factor = 0.075 consumer_goods_factor = 0.02 }
+        }
+        aoi_bel_neutral_industry = {
+            picture = aoi_bel_neutral_industry
+            modifier = { industrial_capacity_factory = 0.04 war_support_factor = -0.035 }
+        }
+        aoi_per_qajar_concessions = {
+            picture = aoi_per_qajar_concessions
+            modifier = { production_speed_infrastructure_factor = 0.06 political_power_factor = -0.045 }
+        }
+        aoi_sia_buffer_diplomacy = {
+            picture = aoi_sia_buffer_diplomacy
+            modifier = { trade_opinion_factor = 0.05 war_support_factor = -0.025 }
+        }
+        aoi_xaf_frontier_jirga = {
+            picture = aoi_xaf_frontier_jirga
+            modifier = { army_org_factor = 0.035 political_power_factor = -0.045 }
+        }
+        aoi_xnp_rana_regency = {
+            picture = aoi_xnp_rana_regency
+            modifier = { stability_factor = 0.035 research_speed_factor = -0.025 }
+        }
+        aoi_xtb_plateau_authority = {
+            picture = aoi_xtb_plateau_authority
+            modifier = { stability_factor = 0.04 production_speed_infrastructure_factor = -0.05 }
+        }
+    }
+}

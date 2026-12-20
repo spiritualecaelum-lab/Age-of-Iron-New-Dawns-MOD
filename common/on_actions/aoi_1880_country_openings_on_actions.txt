@@ -1,0 +1,115 @@
+# This hook is country-scoped, matching base game on_daily. No bookmark effects.
+on_actions = {
+    on_daily = {
+        effect = {
+            if = {
+                limit = {
+                    date > 1879.12.31
+                    date < 1880.2.1
+                    has_start_date > 1879.12.31
+                    has_start_date < 1880.1.2
+                    is_ai = no
+                    NOT = { has_country_flag = AOI_1880_COUNTRY_OPENING_SEEN }
+                    OR = {
+                        original_tag = NGC
+                        original_tag = SGL
+                        original_tag = XBR
+                        original_tag = XFR
+                        original_tag = XRU
+                        original_tag = XAH
+                        original_tag = XOT
+                        original_tag = XQG
+                        original_tag = XJP
+                        original_tag = ITA
+                        original_tag = SPR
+                        original_tag = SWE
+                        original_tag = HOL
+                        original_tag = BEL
+                        original_tag = PER
+                        original_tag = SIA
+                        original_tag = XAF
+                        original_tag = XNP
+                        original_tag = XTB
+                    }
+                }
+                set_country_flag = AOI_1880_COUNTRY_OPENING_SEEN
+                if = {
+                    limit = { original_tag = NGC }
+                    country_event = { id = aoi_1880_opening.1 }
+                }
+                else_if = {
+                    limit = { original_tag = SGL }
+                    country_event = { id = aoi_1880_opening.2 }
+                }
+                else_if = {
+                    limit = { original_tag = XBR }
+                    country_event = { id = aoi_1880_opening.3 }
+                }
+                else_if = {
+                    limit = { original_tag = XFR }
+                    country_event = { id = aoi_1880_opening.4 }
+                }
+                else_if = {
+                    limit = { original_tag = XRU }
+                    country_event = { id = aoi_1880_opening.5 }
+                }
+                else_if = {
+                    limit = { original_tag = XAH }
+                    country_event = { id = aoi_1880_opening.6 }
+                }
+                else_if = {
+                    limit = { original_tag = XOT }
+                    country_event = { id = aoi_1880_opening.7 }
+                }
+                else_if = {
+                    limit = { original_tag = XQG }
+                    country_event = { id = aoi_1880_opening.8 }
+                }
+                else_if = {
+                    limit = { original_tag = XJP }
+                    country_event = { id = aoi_1880_opening.9 }
+                }
+                else_if = {
+                    limit = { original_tag = ITA }
+                    country_event = { id = aoi_1880_opening.10 }
+                }
+                else_if = {
+                    limit = { original_tag = SPR }
+                    country_event = { id = aoi_1880_opening.11 }
+                }
+                else_if = {
+                    limit = { original_tag = SWE }
+                    country_event = { id = aoi_1880_opening.12 }
+                }
+                else_if = {
+                    limit = { original_tag = HOL }
+                    country_event = { id = aoi_1880_opening.13 }
+                }
+                else_if = {
+                    limit = { original_tag = BEL }
+                    country_event = { id = aoi_1880_opening.14 }
+                }
+                else_if = {
+                    limit = { original_tag = PER }
+                    country_event = { id = aoi_1880_opening.15 }
+                }
+                else_if = {
+                    limit = { original_tag = SIA }
+                    country_event = { id = aoi_1880_opening.16 }
+                }
+                else_if = {
+                    limit = { original_tag = XAF }
+                    country_event = { id = aoi_1880_opening.17 }
+                }
+                else_if = {
+                    limit = { original_tag = XNP }
+                    country_event = { id = aoi_1880_opening.18 }
+                }
+                else_if = {
+                    limit = { original_tag = XTB }
+                    country_event = { id = aoi_1880_opening.19 }
+                }
+            }
+        }
+    }
+}
